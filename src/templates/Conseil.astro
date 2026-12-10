@@ -6,6 +6,7 @@ import FinalCta from '../components/FinalCta.astro';
 import Quotes from '../components/Quotes.astro';
 import { href, type Lang } from '../i18n';
 import { getContent } from '../content';
+import { withLinks } from '../links';
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const c = getContent(lang, 'conseil');
@@ -15,9 +16,9 @@ const c = getContent(lang, 'conseil');
   {c.sections.map((s: any, i: number) => (
     <section class:list={['block wrap', { 'block-line': i > 0 }]}>
       <div class="split">
-        <h2 class="h2 h2-md">{s.title}</h2>
+        <h2 class="h2 h2-md" set:html={withLinks(s.title)} />
         <div class="split-body">
-          <p>{s.text}</p>
+          <p set:html={withLinks(s.text)} />
           {s.clients && <p class="clients"><span class="label">{s.clientsLabel}</span>{s.clients}</p>}
         </div>
       </div>

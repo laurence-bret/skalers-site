@@ -7,6 +7,7 @@ import Quotes from '../components/Quotes.astro';
 import portrait from '../assets/portrait-laurence-bret-stern.jpg';
 import { href, type Lang } from '../i18n';
 import { getContent } from '../content';
+import { withLinks } from '../links';
 import { person, organization, website } from '../schema';
 
 interface Props { lang: Lang }
@@ -63,11 +64,11 @@ const c = getContent(lang, 'home');
     <div class="accomp-text">
       <p class="eyebrow">{c.leadEyebrow}</p>
       <h2 id="accomp-titre" class="h2">{c.leadTitle}</h2>
-      <p>{c.leadText}</p>
+      <p set:html={withLinks(c.leadText)} />
       <a href={href('conseil', lang)} class="more">{c.leadLink}</a>
     </div>
     <ul class="voies">
-      {c.ways.map((v: any) => (<li class="voie"><span class="voie-name">{v.name}</span><span class="voie-desc">{v.text}</span></li>))}
+      {c.ways.map((v: any) => (<li class="voie"><span class="voie-name" set:html={withLinks(v.name)} /><span class="voie-desc">{v.text}</span></li>))}
     </ul>
   </section>
 

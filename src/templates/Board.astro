@@ -5,6 +5,7 @@ import PageHead from '../components/PageHead.astro';
 import FinalCta from '../components/FinalCta.astro';
 import { href, asset, ui, type Lang } from '../i18n';
 import { getContent } from '../content';
+import { withLinks } from '../links';
 import { person } from '../schema';
 interface Props { lang: Lang }
 const { lang } = Astro.props;
@@ -37,7 +38,7 @@ const c = getContent(lang, 'board');
       </table>
     </div>
     <dl class="notes">
-      {c.notes.map((n: any) => (<div><dt>{n.label}</dt><dd>{n.text}</dd></div>))}
+      {c.notes.map((n: any) => (<div><dt>{n.label}</dt><dd set:html={withLinks(n.text)} /></div>))}
     </dl>
   </section>
 

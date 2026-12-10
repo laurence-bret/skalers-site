@@ -5,6 +5,7 @@ import PageHead from '../components/PageHead.astro';
 import FinalCta from '../components/FinalCta.astro';
 import { href, asset, ui, LINKEDIN, type Lang } from '../i18n';
 import { getContent } from '../content';
+import { withLinks } from '../links';
 import { person } from '../schema';
 interface Props { lang: Lang }
 const { lang } = Astro.props;
@@ -20,7 +21,7 @@ const c = getContent(lang, 'parcours');
   <section class="block wrap">
     <ol class="timeline">
       {c.timeline.map((t: any) => (
-        <li><span class="tl-period">{t.period}</span><div><h2 class="tl-role">{t.role}</h2><p>{t.summary}</p></div></li>
+        <li><span class="tl-period">{t.period}</span><div><h2 class="tl-role" set:html={withLinks(t.role)} /><p set:html={withLinks(t.summary)} /></div></li>
       ))}
     </ol>
     <dl class="notes">

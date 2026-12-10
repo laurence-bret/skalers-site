@@ -255,3 +255,7 @@ h1, h2, h3, .refs-intro { text-wrap: balance; }
   .block-line { padding-top: 48px; }
   .final-sm { padding-top: 64px; padding-bottom: 72px; }
 }
+
+/* Liens vers Mountain Path et Pollen dans les textes */
+a.ext { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.18em; text-decoration-color: color-mix(in srgb, currentColor 45%, transparent); }
+a.ext:hover { color: var(--accent); text-decoration-color: currentColor; }
