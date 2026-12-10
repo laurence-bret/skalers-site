@@ -61,7 +61,7 @@ a:hover { color: var(--accent); }
 
 /* Chiffres clés */
 .stats { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
-.stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); margin: 0; }
+.stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); margin: 0 auto; }
 .stat { padding: 40px 32px; border-left: 1px solid var(--line); display: flex; flex-direction: column-reverse; justify-content: flex-end; gap: 10px; margin: 0; }
 .stat:first-child { padding-left: 0; border-left: 0; }
 .stat dt { font-size: 16px; line-height: 1.5; color: var(--text-2); }
