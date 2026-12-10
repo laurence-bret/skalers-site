@@ -1,0 +1,67 @@
+{
+  "seo": {
+    "title": "Legal notice, Skalers",
+    "description": "Legal notice of the skalers.co website."
+  },
+  "title": "Legal notice",
+  "updated": "",
+  "sections": [
+    {
+      "title": "Publisher",
+      "paragraphs": [
+        "The website www.skalers.co is published by Skalers, a French single-shareholder simplified joint-stock company (SASU) with a share capital of €500.00."
+      ],
+      "items": [
+        "Registered office: 14 rue Jean-Baptiste Pigalle, 75009 Paris, France",
+        "Trade register (RCS): Paris 133 707 570",
+        "SIRET: 133 707 570 00015",
+        "EU VAT number: FR77 133 707 570",
+        "Email: contact@skalers.co",
+        "Phone: +33 7 62 52 15 23"
+      ]
+    },
+    {
+      "title": "Publication director",
+      "paragraphs": [
+        "Laurence Bret-Stern, President of Skalers."
+      ],
+      "items": []
+    },
+    {
+      "title": "Hosting",
+      "paragraphs": [
+        "The website is hosted by GitHub, Inc. (GitHub Pages service), 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, United States. Contact: https://support.github.com/contact"
+      ],
+      "items": []
+    },
+    {
+      "title": "Intellectual property",
+      "paragraphs": [
+        "All content on this website (texts, images, logos, graphics, layout) is the exclusive property of Skalers unless otherwise stated. Any reproduction, representation, modification or use, in whole or in part, without the prior written consent of Skalers is prohibited and may constitute infringement under Articles L.335-2 et seq. of the French Intellectual Property Code."
+      ],
+      "items": []
+    },
+    {
+      "title": "Personal data",
+      "paragraphs": [
+        "The information you send by email is used solely to answer your request and to follow up on the business relationship. It is intended for Skalers and is neither sold nor transferred to third parties. It is kept for as long as needed to handle your request, then for no more than three years after the last contact.",
+        "Under the General Data Protection Regulation (GDPR) and the French Data Protection Act, you may access, rectify or erase your data, restrict or object to its processing, and request its portability. To exercise these rights, write to contact@skalers.co. You may also lodge a complaint with the CNIL (www.cnil.fr)."
+      ],
+      "items": []
+    },
+    {
+      "title": "Cookies",
+      "paragraphs": [
+        "This website only uses cookies that are strictly necessary for it to work."
+      ],
+      "items": []
+    },
+    {
+      "title": "Governing law",
+      "paragraphs": [
+        "This legal notice is governed by French law. In the event of a dispute, and failing an amicable settlement, the courts of Paris have sole jurisdiction."
+      ],
+      "items": []
+    }
+  ]
+}

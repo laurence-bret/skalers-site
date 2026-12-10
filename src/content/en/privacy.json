@@ -1,0 +1,67 @@
+{
+  "seo": {
+    "title": "Privacy policy, Skalers",
+    "description": "How Skalers handles the data you send."
+  },
+  "title": "Privacy policy",
+  "updated": "Last updated: December 2026.",
+  "sections": [
+    {
+      "title": "Data controller",
+      "paragraphs": [
+        "Skalers SASU, 14 rue Jean-Baptiste Pigalle, 75009 Paris, France, represented by Laurence Bret-Stern, President."
+      ],
+      "items": []
+    },
+    {
+      "title": "Data collected",
+      "paragraphs": [
+        "This website has no form. The only data processed is what you send by email to contact@skalers.co: your name, your email address and the content of your message."
+      ],
+      "items": []
+    },
+    {
+      "title": "Purpose and legal basis",
+      "paragraphs": [
+        "This data is used solely to answer your request (board role, offsite, talk, press). Processing is based on the legitimate interest in answering the requests received and, where applicable, on pre-contractual steps taken at your request."
+      ],
+      "items": []
+    },
+    {
+      "title": "Recipients",
+      "paragraphs": [
+        "Messages are read by Laurence Bret-Stern only. They are received in Skalers' mailbox, Gmail (Google Workspace), provided by Google Ireland Limited acting as processor. Data is neither sold nor transferred."
+      ],
+      "items": []
+    },
+    {
+      "title": "Transfers outside the European Union",
+      "paragraphs": [
+        "Google may process some data in the United States. These transfers are covered by the EU-US Data Privacy Framework, to which Google adheres, and by the European Commission's standard contractual clauses."
+      ],
+      "items": []
+    },
+    {
+      "title": "Retention",
+      "paragraphs": [
+        "Messages are kept for as long as needed to handle the request, then for no more than three years after the last contact."
+      ],
+      "items": []
+    },
+    {
+      "title": "Audience measurement",
+      "paragraphs": [
+        "This website uses no audience measurement tool."
+      ],
+      "items": []
+    },
+    {
+      "title": "Your rights",
+      "paragraphs": [
+        "You have the right to access, rectify, erase, restrict and object to the processing of your data. To exercise these rights, write to contact@skalers.co.",
+        "You may also lodge a complaint with the CNIL (cnil.fr) or, in the UK, with the ICO (ico.org.uk)."
+      ],
+      "items": []
+    }
+  ]
+}

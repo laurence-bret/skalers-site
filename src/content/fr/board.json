@@ -1,0 +1,84 @@
+{
+  "seo": {
+    "title": "Administratrice indépendante et NED, Laurence Bret-Stern",
+    "description": "Mandats au Royaume-Uni depuis 2015, certifiée emlyon. Expansion internationale, croissance rentable, équipe de direction."
+  },
+  "eyebrow": "Conseil d'administration",
+  "title": "Administratrice indépendante et Non-Executive Director",
+  "intro": "Depuis 2015, je siège dans des conseils d'entreprises en croissance au Royaume-Uni. Je m'appuie sur 25 ans de direction opérationnelle dans des groupes internationaux et sur une formation à la gouvernance (Objectif Conseil d'Administration, emlyon business school).",
+  "bringTitle": "Ce que j'apporte à un conseil",
+  "bring": [
+    {
+      "title": "Expansion internationale",
+      "text": "Revue de la stratégie d'expansion et du go-to-market. J'ai lancé LinkedIn dans six pays et dirigé des équipes dans dix pays."
+    },
+    {
+      "title": "Croissance rentable",
+      "text": "Pilotage de la performance et discipline opérationnelle, du plan au compte de résultat."
+    },
+    {
+      "title": "Équipe de direction",
+      "text": "Recrutement et évaluation des dirigeants, organisation, culture d'entreprise."
+    },
+    {
+      "title": "Transformation digitale",
+      "text": "Accompagnement des entreprises établies face au numérique et à l'IA."
+    }
+  ],
+  "rolesTitle": "Mandats",
+  "columns": {
+    "company": "Société",
+    "sector": "Secteur, pays",
+    "role": "Rôle",
+    "contribution": "Contribution"
+  },
+  "roles": [
+    {
+      "company": "Kite Insights",
+      "sector": "Conseil et communication RSE, Royaume-Uni",
+      "role": "Non-Executive Director, depuis 2024",
+      "contribution": "Croissance rentable et discipline opérationnelle"
+    },
+    {
+      "company": "EMC3",
+      "sector": "Événementiel, Royaume-Uni",
+      "role": "Membre du board, depuis 2022",
+      "contribution": "Culture et organisation"
+    },
+    {
+      "company": "OneRagtime",
+      "sector": "Capital-risque, Royaume-Uni",
+      "role": "Non-Executive Director, 2015-2021",
+      "contribution": "Conformité"
+    },
+    {
+      "company": "ANDigital",
+      "sector": "Services informatiques, Royaume-Uni",
+      "role": "Membre du board, 2015-2017",
+      "contribution": "Structuration et expansion internationale : CA de 6 M£ à 43 M£"
+    }
+  ],
+  "notes": [
+    {
+      "label": "Mandat social",
+      "text": "Directrice générale et mandataire sociale de Mountain Path SAS depuis 2020."
+    },
+    {
+      "label": "Lagardère SCA (2020)",
+      "text": "Candidate au conseil de surveillance, recommandée par Amber Capital. Six mois de travail approfondi sur la gouvernance, la stratégie et les enjeux actionnariaux du groupe."
+    },
+    {
+      "label": "Investissements",
+      "text": "Investisseuse early-stage dans PhantomBuster, Homa Games, Dift et ANDigital. Associée de Snö Eternelle (cosmétiques) depuis 2019."
+    }
+  ],
+  "seekTitle": "Les conseils que je souhaite rejoindre",
+  "seek": [
+    "Entreprises établies en transition ou en expansion internationale : ETI, groupes familiaux, PME cotées.",
+    "Scale-ups en phase de croissance.",
+    "En France, au Royaume-Uni, en Suisse et en Belgique."
+  ],
+  "cvLabel": "Télécharger mon CV (PDF)",
+  "finalTitle": "Vous composez ou renouvelez un conseil ?",
+  "finalCta": "Échangeons"
+}

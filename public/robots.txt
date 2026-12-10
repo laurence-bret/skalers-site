@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://skalers.co/sitemap-index.xml

@@ -1,0 +1,70 @@
+{
+  "seo": {
+    "title": "Leadership des comités de direction, Mountain Path",
+    "description": "Séminaires Comex en haute montagne à Chamonix, formations Pollen et conseil go-to-market Skalers."
+  },
+  "eyebrow": "Accompagnement des dirigeants",
+  "title": "Vos compétences, votre changement d'échelle",
+  "intro": "Skills + Scale = SKALE. Une entreprise change d'échelle quand son équipe dirigeante change d'échelle avec elle. J'accompagne les comités de direction par trois voies complémentaires.",
+  "sections": [
+    {
+      "title": "Mountain Path : le leadership en haute montagne",
+      "text": "En 2020, je me suis associée avec Blaise Agresti, ancien commandant du PGHM de Chamonix, pour co-diriger la société Mountain Path, dont je suis aujourd'hui directrice générale. Nous emmenons les Comex et Codir en montagne pour travailler la décision, la cohésion et la conduite du changement sous pression. Organisme certifié Qualiopi, une trentaine d'entreprises par an, dont 25 % internationales.",
+      "clientsLabel": "Ils nous ont fait confiance",
+      "clients": "EY, Deloitte, PwC, BNP Paribas, Société Générale, L'Oréal, Carrefour, Club Med, TotalEnergies, Schneider Electric, Porsche, Safran, Orange, HEC Paris, Wharton",
+      "quotesLabel": "",
+      "quotes": []
+    },
+    {
+      "title": "Formation des cadres avec Pollen",
+      "text": "Je conçois et anime des formations pratiques sur le leadership, la décision et l'audace en contexte incertain. Plus de 1 000 personnes formées, satisfaction moyenne de 4,9/5.",
+      "clientsLabel": "Clients",
+      "clients": "L'Oréal, Canal+, Club Med, BNP Paribas, LVMH, EY, Carrefour, JCDecaux",
+      "quotesLabel": "Ce qu'en disent les participants (dirigeants de groupes du CAC 40)",
+      "quotes": [
+        {
+          "text": "Excellent atelier. Illustration très concrète des concepts présentés.",
+          "author": ""
+        },
+        {
+          "text": "Très, très intéressant, vivant, très bien animé.",
+          "author": ""
+        },
+        {
+          "text": "Une formation très concrète, très intéressante. Des outils à tester.",
+          "author": ""
+        },
+        {
+          "text": "Session très intéressante, qui permet de faire un pas de côté par rapport à nos manières de faire.",
+          "author": ""
+        }
+      ]
+    },
+    {
+      "title": "Skalers : croissance et go-to-market",
+      "text": "De 2018 à 2020 depuis Londres, Skalers a conseillé des scale-ups en série B et C sur leur marque et leur stratégie d'acquisition avant levée de fonds : Brevo (ex-Sendinblue), Leapwork, GetAccept, Proofpoint (ex-Tessian), PhantomBuster et d'autres. Skalers reste le cadre de mes missions de conseil.",
+      "clientsLabel": "",
+      "clients": "",
+      "quotesLabel": "Ce qu'en disent les dirigeants (traduit de l'anglais)",
+      "quotes": [
+        {
+          "text": "La vision et l'expérience de Laurence ont permis à Brevo d'avancer sur de nombreux sujets importants, comme l'identité de marque, la stratégie marketing et le pricing.",
+          "author": "Armand Thiberge, fondateur et CEO de Brevo"
+        },
+        {
+          "text": "Laurence a animé une série d'ateliers courts et à fort impact qui nous ont énormément aidés à aligner notre équipe et à construire notre stratégie go-to-market.",
+          "author": "Oliver Muhr, CEO de Zvoove"
+        },
+        {
+          "text": "J'ai été vraiment impressionné par l'impact de Laurence en seulement deux jours.",
+          "author": "Christian Brink Frederiksen, CEO de Leapwork"
+        }
+      ]
+    }
+  ],
+  "speakingTitle": "Conférences",
+  "speakingText": "J'interviens aussi en conférence et en séminaire de direction sur six thèmes, nourris de 25 ans dans la tech et de la haute montagne.",
+  "speakingLink": "Voir les conférences →",
+  "finalTitle": "Un séminaire de direction ou une formation à organiser ?",
+  "finalCta": "Parlons-en"
+}

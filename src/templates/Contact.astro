@@ -1,0 +1,35 @@
+---
+// Contact : lien e-mail vers contact@skalers.co (décision de Laurence, 10/12/2026), plus LinkedIn.
+import Base from '../layouts/Base.astro';
+import { EMAIL, LINKEDIN, type Lang } from '../i18n';
+import { getContent } from '../content';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const c = getContent(lang, 'contact');
+const mailto = (subject?: string) => `mailto:${EMAIL}${subject ? `?subject=${encodeURIComponent(subject)}` : ''}`;
+---
+<Base title={c.seo.title} description={c.seo.description} lang={lang} page="contact">
+  <section class="contact wrap">
+    <div class="contact-intro">
+      <p class="eyebrow">{c.eyebrow}</p>
+      <h1 class="h1-page">{c.title}</h1>
+      <p class="lead">{c.intro}</p>
+      <div class="contact-other">
+        <a href={LINKEDIN} target="_blank" rel="noopener" class="more">LinkedIn →</a>
+        <span>{c.places}</span>
+      </div>
+    </div>
+    <div class="contact-card">
+      <p class="contact-label">{c.writeLabel}</p>
+      <a class="contact-email" href={mailto()}>{EMAIL}</a>
+      <p class="contact-label">{c.subjectsLabel}</p>
+      <ul class="contact-subjects">
+        {c.subjects.map((s: any) => (<li><a href={mailto(s.label)} data-objet={s.key} class="btn btn-outline">{s.label}</a></li>))}
+      </ul>
+    </div>
+  </section>
+</Base>
+<script>
+  const objet = new URLSearchParams(location.search).get('objet');
+  if (objet) document.querySelector(`[data-objet="${CSS.escape(objet)}"]`)?.classList.add('is-active');
+</script>

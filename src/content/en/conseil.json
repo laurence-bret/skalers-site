@@ -1,0 +1,70 @@
+{
+  "seo": {
+    "title": "Executive team leadership, Mountain Path and Skalers",
+    "description": "Leadership offsites in the Chamonix mountains, Pollen training and Skalers go-to-market advisory."
+  },
+  "eyebrow": "Advisory",
+  "title": "Your skills, your scale",
+  "intro": "Skills + Scale = SKALE. A company scales when its leadership team scales with it. I support executive teams in three complementary ways.",
+  "sections": [
+    {
+      "title": "Mountain Path: leadership in the high mountains",
+      "text": "In 2020 I partnered with Blaise Agresti, former commander of the Chamonix mountain rescue unit (PGHM), to co-lead Mountain Path, where I am now Managing Director. We take executive and management committees into the mountains to work on decision-making, cohesion and leading change under pressure. Qualiopi-certified, around thirty companies a year, 25% of them international.",
+      "clientsLabel": "Clients include",
+      "clients": "EY, Deloitte, PwC, BNP Paribas, Société Générale, L'Oréal, Carrefour, Club Med, TotalEnergies, Schneider Electric, Porsche, Safran, Orange, HEC Paris, Wharton",
+      "quotesLabel": "",
+      "quotes": []
+    },
+    {
+      "title": "Executive training with Pollen",
+      "text": "I design and deliver hands-on training on leadership, decision-making and bold action in uncertain times. 1,000+ participants trained, 4.9/5 average satisfaction.",
+      "clientsLabel": "Clients",
+      "clients": "L'Oréal, Canal+, Club Med, BNP Paribas, LVMH, EY, Carrefour, JCDecaux",
+      "quotesLabel": "What participants say (executives of CAC 40 groups, translated from French)",
+      "quotes": [
+        {
+          "text": "Excellent workshop. Very concrete illustration of the concepts presented.",
+          "author": ""
+        },
+        {
+          "text": "Very, very interesting, lively, very well facilitated.",
+          "author": ""
+        },
+        {
+          "text": "A very practical, very interesting training. Tools to try out.",
+          "author": ""
+        },
+        {
+          "text": "A very interesting session that helps us step back from the way we usually do things.",
+          "author": ""
+        }
+      ]
+    },
+    {
+      "title": "Skalers: growth and go-to-market",
+      "text": "From 2018 to 2020, from London, Skalers advised Series B and C scale-ups on brand and acquisition strategy ahead of fundraising: Brevo (formerly Sendinblue), Leapwork, GetAccept, Proofpoint (formerly Tessian), PhantomBuster and others. Skalers remains the home of my advisory work.",
+      "clientsLabel": "",
+      "clients": "",
+      "quotesLabel": "What leaders say",
+      "quotes": [
+        {
+          "text": "Laurence's insight and experience have allowed Brevo to advance on many important topics such as brand identity, marketing strategy and pricing.",
+          "author": "Armand Thiberge, Founder & CEO, Brevo"
+        },
+        {
+          "text": "Laurence ran a series of lean, high-impact workshops that helped us tremendously to align our team and craft our go-to-market strategy.",
+          "author": "Oliver Muhr, CEO, Zvoove"
+        },
+        {
+          "text": "I was really amazed by the impact Laurence showed in only 2 days.",
+          "author": "Christian Brink Frederiksen, CEO, Leapwork"
+        }
+      ]
+    }
+  ],
+  "speakingTitle": "Speaking",
+  "speakingText": "I also speak at conferences and leadership offsites on six topics, drawing on 25 years in tech and on the high mountains.",
+  "speakingLink": "See talks →",
+  "finalTitle": "Planning a leadership offsite or a training?",
+  "finalCta": "Let's talk"
+}

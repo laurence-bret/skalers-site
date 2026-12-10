@@ -1,0 +1,50 @@
+---
+// Conseil d'administration. Textes : src/content/<langue>/board.json (section /board du doc des textes).
+import Base from '../layouts/Base.astro';
+import PageHead from '../components/PageHead.astro';
+import FinalCta from '../components/FinalCta.astro';
+import { href, asset, ui, type Lang } from '../i18n';
+import { getContent } from '../content';
+import { person } from '../schema';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const c = getContent(lang, 'board');
+---
+<Base title={c.seo.title} description={c.seo.description} lang={lang} page="board" jsonLd={[person(lang)]}>
+  <PageHead eyebrow={c.eyebrow} title={c.title} intro={c.intro}>
+    <a href={asset(ui[lang].cv)} class="more" target="_blank" rel="noopener">{c.cvLabel} →</a>
+  </PageHead>
+
+  <section class="block wrap">
+    <h2 class="h2">{c.bringTitle}</h2>
+    <ol class="cards">
+      {c.bring.map((b: any, i: number) => (
+        <li class="card card-text"><span class="card-num" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span><h3>{b.title}</h3><p>{b.text}</p></li>
+      ))}
+    </ol>
+  </section>
+
+  <section class="block wrap">
+    <h2 class="h2">{c.rolesTitle}</h2>
+    <div class="table-wrap">
+      <table class="table stack">
+        <thead><tr><th scope="col">{c.columns.company}</th><th scope="col">{c.columns.sector}</th><th scope="col">{c.columns.role}</th><th scope="col">{c.columns.contribution}</th></tr></thead>
+        <tbody>
+          {c.roles.map((r: any) => (
+            <tr><th scope="row" data-l={c.columns.company}>{r.company}</th><td data-l={c.columns.sector}>{r.sector}</td><td data-l={c.columns.role}>{r.role}</td><td data-l={c.columns.contribution}>{r.contribution}</td></tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+    <dl class="notes">
+      {c.notes.map((n: any) => (<div><dt>{n.label}</dt><dd>{n.text}</dd></div>))}
+    </dl>
+  </section>
+
+  <section class="block wrap">
+    <h2 class="h2">{c.seekTitle}</h2>
+    <ul class="ticks">{c.seek.map((s: string) => <li>{s}</li>)}</ul>
+  </section>
+
+  <FinalCta title={c.finalTitle} cta={c.finalCta} href={href('contact', lang, '?objet=mandat')} />
+</Base>

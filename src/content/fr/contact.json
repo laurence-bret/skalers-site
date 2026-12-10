@@ -1,0 +1,30 @@
+{
+  "seo": {
+    "title": "Contacter Laurence Bret-Stern",
+    "description": "Mandat d'administratrice, séminaire de direction ou conférence : échangeons."
+  },
+  "eyebrow": "Contact",
+  "title": "Parlons de votre conseil ou de votre équipe de direction",
+  "intro": "Un mandat d'administratrice, un séminaire de direction ou une conférence ? Dites-moi en quelques lignes ce que vous avez en tête. Je réponds personnellement.",
+  "places": "Chamonix, Paris",
+  "writeLabel": "Écrivez-moi",
+  "subjectsLabel": "Ou choisissez l'objet de votre message",
+  "subjects": [
+    {
+      "key": "mandat",
+      "label": "Mandat d'administratrice"
+    },
+    {
+      "key": "conseil",
+      "label": "Conseil et séminaire"
+    },
+    {
+      "key": "conference",
+      "label": "Conférence"
+    },
+    {
+      "key": "presse",
+      "label": "Presse"
+    }
+  ]
+}

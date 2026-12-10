@@ -1,0 +1,70 @@
+{
+  "seo": {
+    "title": "Laurence Bret-Stern career: LinkedIn, Pipedrive, AOL",
+    "description": "30 years scaling businesses in the UK, France, the US and the Netherlands."
+  },
+  "eyebrow": "Career",
+  "title": "30 years of scaling businesses",
+  "intro": "From telecoms to tech, then from boardrooms to the high mountains, I have worked in the United States, the UK, the Netherlands, Estonia and France.",
+  "cvLabel": "Download CV (PDF)",
+  "linkedinLabel": "View my LinkedIn profile",
+  "columns": {
+    "period": "Period",
+    "role": "Role",
+    "summary": "In short"
+  },
+  "timeline": [
+    {
+      "period": "Since 2020",
+      "role": "Mountain Path, partner, now Managing Director (Chamonix)",
+      "summary": "Leadership development for executive teams in the high mountains"
+    },
+    {
+      "period": "Since 2025",
+      "role": "Pollen, executive trainer",
+      "summary": "1,000+ managers trained, 4.9/5"
+    },
+    {
+      "period": "2018-2020",
+      "role": "Skalers, founder (London)",
+      "summary": "Advisory for Series B and C scale-ups"
+    },
+    {
+      "period": "2017-2018",
+      "role": "Pipedrive, Chief Revenue Officer (London)",
+      "summary": "Revenue from $35M to $55M, ARPU +30%, team of 75, Series C"
+    },
+    {
+      "period": "2010-2017",
+      "role": "LinkedIn, Senior Marketing Director EMEA and LATAM",
+      "summary": "EMEA revenue from $14M to $1B, launches in 6 countries including France (2011), team of 35 across 10 countries"
+    },
+    {
+      "period": "2008-2010",
+      "role": "Silentale, CMO (Paris)",
+      "summary": "Launch of a digital data aggregation service"
+    },
+    {
+      "period": "2002-2008",
+      "role": "AOL, European Marketing Director (Paris)",
+      "summary": "Shift from subscriptions to digital advertising, broadband launch"
+    },
+    {
+      "period": "1991-2001",
+      "role": "Euronet Internet, France Telecom North America, France Telecom R&D",
+      "summary": "Marketing, business development, financial analysis"
+    }
+  ],
+  "facts": [
+    {
+      "label": "Education",
+      "text": "Université Paris Dauphine (Master's in Finance, postgraduate degree in Media and Telecoms). emlyon business school (Certificate in Board Governance, Objectif Conseil d'Administration)."
+    },
+    {
+      "label": "Languages",
+      "text": "French (native), English (fluent)."
+    }
+  ],
+  "finalTitle": "Looking for an international, hands‑on board member?",
+  "finalCta": "Let's talk"
+}

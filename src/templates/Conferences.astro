@@ -1,0 +1,30 @@
+---
+// Conférences. Textes : src/content/<langue>/conferences.json.
+import Base from '../layouts/Base.astro';
+import PageHead from '../components/PageHead.astro';
+import FinalCta from '../components/FinalCta.astro';
+import Quotes from '../components/Quotes.astro';
+import { href, type Lang } from '../i18n';
+import { getContent } from '../content';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const c = getContent(lang, 'conferences');
+---
+<Base title={c.seo.title} description={c.seo.description} lang={lang} page="conferences">
+  <PageHead eyebrow={c.eyebrow} title={c.title} intro={c.intro} />
+  <section class="block wrap">
+    <ol class="cards">
+      {c.topics.map((t: string, i: number) => (
+        <li class="card"><span class="card-num" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span><h3>{t}</h3></li>
+      ))}
+    </ol>
+    <p class="clients"><span class="label">{c.stagesLabel}</span>{c.stages}</p>
+  </section>
+  <section class="quotes">
+    <div class="wrap quotes-inner">
+      <p class="label">{c.quotesLabel}</p>
+      <Quotes quotes={c.quotes} lang={lang} small />
+    </div>
+  </section>
+  <FinalCta title={c.finalTitle} cta={c.finalCta} href={href('contact', lang, '?objet=conference')} />
+</Base>

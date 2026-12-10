@@ -1,0 +1,67 @@
+{
+  "seo": {
+    "title": "Mentions légales, Skalers",
+    "description": "Mentions légales du site skalers.co."
+  },
+  "title": "Mentions légales",
+  "updated": "",
+  "sections": [
+    {
+      "title": "Éditeur du site",
+      "paragraphs": [
+        "Le site www.skalers.co est édité par Skalers, société par actions simplifiée à associé unique (SASU) au capital de 500,00 euros."
+      ],
+      "items": [
+        "Siège social : 14 rue Jean-Baptiste Pigalle, 75009 Paris, France",
+        "RCS : Paris 133 707 570",
+        "SIRET : 133 707 570 00015",
+        "N° de TVA intracommunautaire : FR77 133 707 570",
+        "E-mail : contact@skalers.co",
+        "Téléphone : +33 7 62 52 15 23"
+      ]
+    },
+    {
+      "title": "Directrice de la publication",
+      "paragraphs": [
+        "Laurence Bret-Stern, Présidente de Skalers."
+      ],
+      "items": []
+    },
+    {
+      "title": "Hébergement",
+      "paragraphs": [
+        "Le site est hébergé par GitHub, Inc. (service GitHub Pages), 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis. Contact : https://support.github.com/contact"
+      ],
+      "items": []
+    },
+    {
+      "title": "Propriété intellectuelle",
+      "paragraphs": [
+        "L'ensemble des contenus de ce site (textes, images, logos, graphismes, mise en page) est la propriété exclusive de Skalers, sauf mention contraire. Toute reproduction, représentation, modification ou exploitation, totale ou partielle, sans l'autorisation écrite préalable de Skalers est interdite et pourrait constituer une contrefaçon au sens des articles L.335-2 et suivants du Code de la propriété intellectuelle."
+      ],
+      "items": []
+    },
+    {
+      "title": "Données personnelles",
+      "paragraphs": [
+        "Les informations que vous transmettez par e-mail servent uniquement à répondre à votre demande et à assurer le suivi de la relation commerciale. Elles sont destinées à Skalers et ne sont ni vendues ni cédées à des tiers. Elles sont conservées le temps nécessaire au traitement de votre demande, puis au maximum trois ans après le dernier contact.",
+        "Conformément au Règlement général sur la protection des données (RGPD) et à la loi Informatique et Libertés, vous pouvez accéder à vos données, les faire rectifier ou effacer, limiter leur traitement ou vous y opposer, et demander leur portabilité. Pour exercer ces droits, écrivez à contact@skalers.co. Vous pouvez aussi déposer une réclamation auprès de la CNIL (www.cnil.fr)."
+      ],
+      "items": []
+    },
+    {
+      "title": "Cookies",
+      "paragraphs": [
+        "Ce site n'utilise que les cookies strictement nécessaires à son fonctionnement."
+      ],
+      "items": []
+    },
+    {
+      "title": "Droit applicable",
+      "paragraphs": [
+        "Les présentes mentions légales sont soumises au droit français. En cas de litige, et à défaut de résolution amiable, les tribunaux de Paris sont seuls compétents."
+      ],
+      "items": []
+    }
+  ]
+}

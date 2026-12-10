@@ -1,0 +1,122 @@
+{
+  "seo": {
+    "title": "Presse et interventions, Laurence Bret-Stern",
+    "description": "Articles, podcasts et conférences : Les Echos, daphni, emlyon, Les Sommets, Pollen."
+  },
+  "eyebrow": "Interventions et presse",
+  "title": "Interventions, presse et podcasts",
+  "intro": "Leadership, décision dans l'incertitude, hypercroissance : mes interventions récentes, du plus récent au plus ancien.",
+  "columns": {
+    "date": "Date",
+    "source": "Média ou événement",
+    "format": "Format",
+    "topic": "Sujet"
+  },
+  "items": [
+    {
+      "sortDate": "2026-07",
+      "date": "Juillet 2026",
+      "source": "Les Echos",
+      "url": "https://www.lesechos.fr/idees-debats/leadership-management/revenir-a-un-leadership-radical-pour-aborder-les-difficultes-avec-les-bons-ancrages-quand-une-mutation-anthropologique-embarque-dirigeants-et-ia-2245075",
+      "format": "Chronique",
+      "topic": "Revenir à un leadership radical face à l'IA"
+    },
+    {
+      "sortDate": "2025-05",
+      "date": "Mai 2025",
+      "source": "daphni, épisode 31",
+      "url": "https://www.youtube.com/watch?v=Egcza9C25EE",
+      "format": "Podcast vidéo",
+      "topic": "Mountain Path"
+    },
+    {
+      "sortDate": "2025-04",
+      "date": "Avril 2025",
+      "source": "Pollen",
+      "url": "https://pollen.fr/blog/leadership-incertitude-haute-montagne",
+      "format": "Article",
+      "topic": "Le leadership dans l'incertitude, leçons de la haute montagne"
+    },
+    {
+      "sortDate": "2025-01",
+      "date": "Janvier 2025",
+      "source": "Yes We Care",
+      "url": "https://www.youtube.com/watch?v=ECt2Ggnccck",
+      "format": "Vidéo",
+      "topic": "Du sommet de la tech au leadership en altitude"
+    },
+    {
+      "sortDate": "2024-11",
+      "date": "Novembre 2024",
+      "source": "emlyon business school",
+      "url": "https://em-lyon.com/fr/executive/portraits/laurence-bret-stern",
+      "format": "Portrait",
+      "topic": "De Londres à Chamonix, vers les conseils d'administration"
+    },
+    {
+      "sortDate": "2023-04",
+      "date": "Avril 2023",
+      "source": "Les Sommets, Méribel",
+      "url": "https://www.les-sommets.fr/speakers/laurence-brest-stern/",
+      "format": "Conférence",
+      "topic": "Les 6 conditions d'une ascension réussie, métaphore de la performance durable"
+    },
+    {
+      "sortDate": "2020-02",
+      "date": "Février 2020",
+      "source": "Women in Tech",
+      "url": "",
+      "format": "Conférence et atelier",
+      "topic": "« Overcoming our “F” disadvantage » : biais, préparation et entraide des femmes entrepreneures face aux investisseurs"
+    },
+    {
+      "sortDate": "2019-11",
+      "date": "Novembre 2019",
+      "source": "Women's Forum Global Meeting, Paris",
+      "url": "https://events.womens-forum.com/women-s-forum-global-meeting-19/speaker/5827405c-74f6-e911-828b-281878d3c781",
+      "format": "Atelier",
+      "topic": "Leadership au féminin : lever des fonds à armes égales"
+    },
+    {
+      "sortDate": "2018-12",
+      "date": "Décembre 2018",
+      "source": "Ascension Ventures, Londres",
+      "url": "",
+      "format": "Masterclass",
+      "topic": "« How to Scale your SaaS Business » : les 5 piliers du go-to-market"
+    },
+    {
+      "sortDate": "2018-05",
+      "date": "Mai 2018",
+      "source": "Latitude59, Tallinn",
+      "url": "https://latitude59.ee/pipedrive-laurence-bret-stern/",
+      "format": "Conférence",
+      "topic": "Leçons du marketing chez LinkedIn et Pipedrive"
+    },
+    {
+      "sortDate": "2012-10",
+      "date": "Octobre 2012",
+      "source": "ViuzAndCo",
+      "url": "https://www.youtube.com/watch?v=EfD-NfGABgo",
+      "format": "Vidéo",
+      "topic": "LinkedIn"
+    }
+  ],
+  "profilesLabel": "Profils conférencière",
+  "profiles": [
+    {
+      "name": "Pollen",
+      "url": "https://pollen.fr/trainers/laurence-bret-stern"
+    },
+    {
+      "name": "Les Speakers",
+      "url": "https://www.lespeakers.com/conferencier/laurence-bret-stern"
+    },
+    {
+      "name": "Orators",
+      "url": "https://orators.fr/les-intervenants/laurence-bret-stern/"
+    }
+  ],
+  "finalTitle": "Demande d'interview ou d'intervention",
+  "finalCta": "Écrivez-moi"
+}

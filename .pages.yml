@@ -1,0 +1,1350 @@
+# Configuration de Pages CMS (https://pagescms.org) : édition des textes sans code.
+# Chaque enregistrement crée un commit sur main, et le site se republie tout seul.
+media:
+  input: public
+  output: /
+content:
+  - name: home_fr
+    label: "Accueil (FR)"
+    type: file
+    path: src/content/fr/home.json
+    format: json
+    fields:
+      - name: seo
+        label: "Référencement (SEO)"
+        type: object
+        fields:
+          - name: title
+            label: "Titre"
+            type: string
+          - name: description
+            label: "Description"
+            type: text
+      - name: eyebrow
+        label: "Surtitre"
+        type: string
+      - name: subtitle
+        label: "Sous-titre"
+        type: text
+      - name: ctaPrimary
+        label: "Bouton principal"
+        type: string
+      - name: ctaSecondary
+        label: "Bouton secondaire"
+        type: string
+      - name: portraitAlt
+        label: "Description du portrait"
+        type: string
+      - name: statsLabel
+        label: "Titre des chiffres (masqué)"
+        type: string
+      - name: stats
+        label: "Chiffres clés"
+        type: object
+        list: true
+        fields:
+          - name: value
+            label: "Chiffre"
+            type: string
+          - name: label
+            label: "Libellé"
+            type: string
+      - name: bringTitle
+        label: "Bloc conseil : titre"
+        type: string
+      - name: bringLink
+        label: "Bloc conseil : lien"
+        type: string
+      - name: bring
+        label: "Vignettes"
+        type: string
+        list: true
+      - name: refsTitle
+        label: "Références : titre"
+        type: string
+      - name: refsIntro
+        label: "Références : phrase"
+        type: text
+      - name: refs
+        label: "Références"
+        type: object
+        list: true
+        fields:
+          - name: category
+            label: "Catégorie"
+            type: string
+          - name: names
+            label: "Noms"
+            type: string
+          - name: wide
+            label: "Pleine largeur"
+            type: boolean
+      - name: leadEyebrow
+        label: "Bloc dirigeants : surtitre"
+        type: string
+      - name: leadTitle
+        label: "Bloc dirigeants : titre"
+        type: string
+      - name: leadText
+        label: "Bloc dirigeants : texte"
+        type: text
+      - name: leadLink
+        label: "Bloc dirigeants : lien"
+        type: string
+      - name: ways
+        label: "Bloc dirigeants : cartes"
+        type: object
+        list: true
+        fields:
+          - name: name
+            label: "Nom"
+            type: string
+          - name: text
+            label: "Texte"
+            type: string
+      - name: quotesTitle
+        label: "Citations : titre"
+        type: string
+      - name: quotes
+        label: "Citations"
+        type: object
+        list: true
+        fields:
+          - name: text
+            label: "Texte"
+            type: text
+          - name: author
+            label: "Auteur"
+            type: string
+      - name: pressLabel
+        label: "Vu dans : libellé"
+        type: string
+      - name: press
+        label: "Vu dans"
+        type: object
+        list: true
+        fields:
+          - name: name
+            label: "Nom"
+            type: string
+          - name: url
+            label: "Lien"
+            type: text
+      - name: finalTitle
+        label: "Appel final : titre"
+        type: string
+      - name: finalCta
+        label: "Appel final : bouton"
+        type: string
+  - name: home_en
+    label: "Accueil (EN)"
+    type: file
+    path: src/content/en/home.json
+    format: json
+    fields:
+      - name: seo
+        label: "Référencement (SEO)"
+        type: object
+        fields:
+          - name: title
+            label: "Titre"
+            type: string
+          - name: description
+            label: "Description"
+            type: text
+      - name: eyebrow
+        label: "Surtitre"
+        type: string
+      - name: subtitle
+        label: "Sous-titre"
+        type: text
+      - name: ctaPrimary
+        label: "Bouton principal"
+        type: string
+      - name: ctaSecondary
+        label: "Bouton secondaire"
+        type: string
+      - name: portraitAlt
+        label: "Description du portrait"
+        type: string
+      - name: statsLabel
+        label: "Titre des chiffres (masqué)"
+        type: string
+      - name: stats
+        label: "Chiffres clés"
+        type: object
+        list: true
+        fields:
+          - name: value
+            label: "Chiffre"
+            type: string
+          - name: label
+            label: "Libellé"
+            type: string
+      - name: bringTitle
+        label: "Bloc conseil : titre"
+        type: string
+      - name: bringLink
+        label: "Bloc conseil : lien"
+        type: string
+      - name: bring
+        label: "Vignettes"
+        type: string
+        list: true
+      - name: refsTitle
+        label: "Références : titre"
+        type: string
+      - name: refsIntro
+        label: "Références : phrase"
+        type: text
+      - name: refs
+        label: "Références"
+        type: object
+        list: true
+        fields:
+          - name: category
+            label: "Catégorie"
+            type: string
+          - name: names
+            label: "Noms"
+            type: string
+          - name: wide
+            label: "Pleine largeur"
+            type: boolean
+      - name: leadEyebrow
+        label: "Bloc dirigeants : surtitre"
+        type: string
+      - name: leadTitle
+        label: "Bloc dirigeants : titre"
+        type: string
+      - name: leadText
+        label: "Bloc dirigeants : texte"
+        type: text
+      - name: leadLink
+        label: "Bloc dirigeants : lien"
+        type: string
+      - name: ways
+        label: "Bloc dirigeants : cartes"
+        type: object
+        list: true
+        fields:
+          - name: name
+            label: "Nom"
+            type: string
+          - name: text
+            label: "Texte"
+            type: string
+      - name: quotesTitle
+        label: "Citations : titre"
+        type: string
+      - name: quotes
+        label: "Citations"
+        type: object
+        list: true
+        fields:
+          - name: text
+            label: "Texte"
+            type: text
+          - name: author
+            label: "Auteur"
+            type: string
+      - name: pressLabel
+        label: "Vu dans : libellé"
+        type: string
+      - name: press
+        label: "Vu dans"
+        type: object
+        list: true
+        fields:
+          - name: name
+            label: "Nom"
+            type: string
+          - name: url
+            label: "Lien"
+            type: text
+      - name: finalTitle
+        label: "Appel final : titre"
+        type: string
+      - name: finalCta
+        label: "Appel final : bouton"
+        type: string
+  - name: board_fr
+    label: "Conseil d'administration (FR)"
+    type: file
+    path: src/content/fr/board.json
+    format: json
+    fields:
+      - name: seo
+        label: "Référencement (SEO)"
+        type: object
+        fields:
+          - name: title
+            label: "Titre"
+            type: string
+          - name: description
+            label: "Description"
+            type: text
+      - name: eyebrow
+        label: "Surtitre"
+        type: string
+      - name: title
+        label: "Titre"
+        type: string
+      - name: intro
+        label: "Introduction"
+        type: text
+      - name: bringTitle
+        label: "Bloc conseil : titre"
+        type: string
+      - name: bring
+        label: "Vignettes"
+        type: object
+        list: true
+        fields:
+          - name: title
+            label: "Titre"
+            type: string
+          - name: text
+            label: "Texte"
+            type: text
+      - name: rolesTitle
+        label: "Mandats : titre"
+        type: string
+      - name: columns
+        label: "En-têtes du tableau"
+        type: object
+        fields:
+          - name: company
+            label: "Société"
+            type: string
+          - name: sector
+            label: "Secteur, pays"
+            type: string
+          - name: role
+            label: "Fonction"
+            type: string
+          - name: contribution
+            label: "Contribution"
+            type: string
+      - name: roles
+        label: "Mandats"
+        type: object
+        list: true
+        fields:
+          - name: company
+            label: "Société"
+            type: string
+          - name: sector
+            label: "Secteur, pays"
+            type: string
+          - name: role
+            label: "Fonction"
+            type: string
+          - name: contribution
+            label: "Contribution"
+            type: string
+      - name: notes
+        label: "Autres engagements"
+        type: object
+        list: true
+        fields:
+          - name: label
+            label: "Libellé"
+            type: string
+          - name: text
+            label: "Texte"
+            type: string
+      - name: seekTitle
+        label: "Conseils recherchés : titre"
+        type: string
+      - name: seek
+        label: "Conseils recherchés"
+        type: text
+        list: true
+      - name: cvLabel
+        label: "Lien CV"
+        type: string
+      - name: finalTitle
+        label: "Appel final : titre"
+        type: string
+      - name: finalCta
+        label: "Appel final : bouton"
+        type: string
+  - name: board_en
+    label: "Conseil d'administration (EN)"
+    type: file
+    path: src/content/en/board.json
+    format: json
+    fields:
+      - name: seo
+        label: "Référencement (SEO)"
+        type: object
+        fields:
+          - name: title
+            label: "Titre"
+            type: string
+          - name: description
+            label: "Description"
+            type: text
+      - name: eyebrow
+        label: "Surtitre"
+        type: string
+      - name: title
+        label: "Titre"
+        type: string
+      - name: intro
+        label: "Introduction"
+        type: text
+      - name: bringTitle
+        label: "Bloc conseil : titre"
+        type: string
+      - name: bring
+        label: "Vignettes"
+        type: object
+        list: true
+        fields:
+          - name: title
+            label: "Titre"
+            type: string
+          - name: text
+            label: "Texte"
+            type: text
+      - name: rolesTitle
+        label: "Mandats : titre"
+        type: string
+      - name: columns
+        label: "En-têtes du tableau"
+        type: object
+        fields:
+          - name: company
+            label: "Société"
+            type: string
+          - name: sector
+            label: "Secteur, pays"
+            type: string
+          - name: role
+            label: "Fonction"
+            type: string
+          - name: contribution
+            label: "Contribution"
+            type: string
+      - name: roles
+        label: "Mandats"
+        type: object
+        list: true
+        fields:
+          - name: company
+            label: "Société"
+            type: string
+          - name: sector
+            label: "Secteur, pays"
+            type: string
+          - name: role
+            label: "Fonction"
+            type: string
+          - name: contribution
+            label: "Contribution"
+            type: string
+      - name: notes
+        label: "Autres engagements"
+        type: object
+        list: true
+        fields:
+          - name: label
+            label: "Libellé"
+            type: string
+          - name: text
+            label: "Texte"
+            type: string
+      - name: seekTitle
+        label: "Conseils recherchés : titre"
+        type: string
+      - name: seek
+        label: "Conseils recherchés"
+        type: text
+        list: true
+      - name: cvLabel
+        label: "Lien CV"
+        type: string
+      - name: finalTitle
+        label: "Appel final : titre"
+        type: string
+      - name: finalCta
+        label: "Appel final : bouton"
+        type: string
+  - name: conseil_fr
+    label: "Accompagnement (FR)"
+    type: file
+    path: src/content/fr/conseil.json
+    format: json
+    fields:
+      - name: seo
+        label: "Référencement (SEO)"
+        type: object
+        fields:
+          - name: title
+            label: "Titre"
+            type: string
+          - name: description
+            label: "Description"
+            type: text
+      - name: eyebrow
+        label: "Surtitre"
+        type: string
+      - name: title
+        label: "Titre"
+        type: string
+      - name: intro
+        label: "Introduction"
+        type: text
+      - name: sections
+        label: "Sections"
+        type: object
+        list: true
+        fields:
+          - name: title
+            label: "Titre"
+            type: string
+          - name: text
+            label: "Texte"
+            type: text
+          - name: clientsLabel
+            label: "Clients : libellé"
+            type: string
+          - name: clients
+            label: "Clients"
+            type: text
+          - name: quotesLabel
+            label: "Citations : libellé"
+            type: string
+          - name: quotes
+            label: "Citations"
+            type: string
+            list: true
+      - name: speakingTitle
+        label: "Conférences : titre"
+        type: string
+      - name: speakingText
+        label: "Conférences : texte"
+        type: text
+      - name: speakingLink
+        label: "Conférences : lien"
+        type: string
+      - name: finalTitle
+        label: "Appel final : titre"
+        type: string
+      - name: finalCta
+        label: "Appel final : bouton"
+        type: string
+  - name: conseil_en
+    label: "Accompagnement (EN)"
+    type: file
+    path: src/content/en/conseil.json
+    format: json
+    fields:
+      - name: seo
+        label: "Référencement (SEO)"
+        type: object
+        fields:
+          - name: title
+            label: "Titre"
+            type: string
+          - name: description
+            label: "Description"
+            type: text
+      - name: eyebrow
+        label: "Surtitre"
+        type: string
+      - name: title
+        label: "Titre"
+        type: string
+      - name: intro
+        label: "Introduction"
+        type: text
+      - name: sections
+        label: "Sections"
+        type: object
+        list: true
+        fields:
+          - name: title
+            label: "Titre"
+            type: string
+          - name: text
+            label: "Texte"
+            type: text
+          - name: clientsLabel
+            label: "Clients : libellé"
+            type: string
+          - name: clients
+            label: "Clients"
+            type: text
+          - name: quotesLabel
+            label: "Citations : libellé"
+            type: string
+          - name: quotes
+            label: "Citations"
+            type: string
+            list: true
+      - name: speakingTitle
+        label: "Conférences : titre"
+        type: string
+      - name: speakingText
+        label: "Conférences : texte"
+        type: text
+      - name: speakingLink
+        label: "Conférences : lien"
+        type: string
+      - name: finalTitle
+        label: "Appel final : titre"
+        type: string
+      - name: finalCta
+        label: "Appel final : bouton"
+        type: string
+  - name: conferences_fr
+    label: "Conférences (FR)"
+    type: file
+    path: src/content/fr/conferences.json
+    format: json
+    fields:
+      - name: seo
+        label: "Référencement (SEO)"
+        type: object
+        fields:
+          - name: title
+            label: "Titre"
+            type: string
+          - name: description
+            label: "Description"
+            type: text
+      - name: eyebrow
+        label: "Surtitre"
+        type: string
+      - name: title
+        label: "Titre"
+        type: string
+      - name: intro
+        label: "Introduction"
+        type: text
+      - name: topics
+        label: "Thèmes"
+        type: string
+        list: true
+      - name: stagesLabel
+        label: "Scènes : libellé"
+        type: string
+      - name: stages
+        label: "Scènes"
+        type: string
+      - name: quotesLabel
+        label: "Citations : libellé"
+        type: string
+      - name: quotes
+        label: "Citations"
+        type: object
+        list: true
+        fields:
+          - name: text
+            label: "Texte"
+            type: string
+      - name: finalTitle
+        label: "Appel final : titre"
+        type: string
+      - name: finalCta
+        label: "Appel final : bouton"
+        type: string
+  - name: conferences_en
+    label: "Conférences (EN)"
+    type: file
+    path: src/content/en/conferences.json
+    format: json
+    fields:
+      - name: seo
+        label: "Référencement (SEO)"
+        type: object
+        fields:
+          - name: title
+            label: "Titre"
+            type: string
+          - name: description
+            label: "Description"
+            type: text
+      - name: eyebrow
+        label: "Surtitre"
+        type: string
+      - name: title
+        label: "Titre"
+        type: string
+      - name: intro
+        label: "Introduction"
+        type: text
+      - name: topics
+        label: "Thèmes"
+        type: string
+        list: true
+      - name: stagesLabel
+        label: "Scènes : libellé"
+        type: string
+      - name: stages
+        label: "Scènes"
+        type: string
+      - name: quotesLabel
+        label: "Citations : libellé"
+        type: string
+      - name: quotes
+        label: "Citations"
+        type: object
+        list: true
+        fields:
+          - name: text
+            label: "Texte"
+            type: string
+      - name: finalTitle
+        label: "Appel final : titre"
+        type: string
+      - name: finalCta
+        label: "Appel final : bouton"
+        type: string
+  - name: parcours_fr
+    label: "Parcours (FR)"
+    type: file
+    path: src/content/fr/parcours.json
+    format: json
+    fields:
+      - name: seo
+        label: "Référencement (SEO)"
+        type: object
+        fields:
+          - name: title
+            label: "Titre"
+            type: string
+          - name: description
+            label: "Description"
+            type: text
+      - name: eyebrow
+        label: "Surtitre"
+        type: string
+      - name: title
+        label: "Titre"
+        type: string
+      - name: intro
+        label: "Introduction"
+        type: text
+      - name: cvLabel
+        label: "Lien CV"
+        type: string
+      - name: linkedinLabel
+        label: "Lien LinkedIn"
+        type: string
+      - name: columns
+        label: "En-têtes du tableau"
+        type: object
+        fields:
+          - name: period
+            label: "Période"
+            type: string
+          - name: role
+            label: "Fonction"
+            type: string
+          - name: summary
+            label: "En bref"
+            type: string
+      - name: timeline
+        label: "Frise"
+        type: object
+        list: true
+        fields:
+          - name: period
+            label: "Période"
+            type: string
+          - name: role
+            label: "Fonction"
+            type: string
+          - name: summary
+            label: "En bref"
+            type: string
+      - name: facts
+        label: "Formation et langues"
+        type: object
+        list: true
+        fields:
+          - name: label
+            label: "Libellé"
+            type: string
+          - name: text
+            label: "Texte"
+            type: text
+      - name: finalTitle
+        label: "Appel final : titre"
+        type: string
+      - name: finalCta
+        label: "Appel final : bouton"
+        type: string
+  - name: parcours_en
+    label: "Parcours (EN)"
+    type: file
+    path: src/content/en/parcours.json
+    format: json
+    fields:
+      - name: seo
+        label: "Référencement (SEO)"
+        type: object
+        fields:
+          - name: title
+            label: "Titre"
+            type: string
+          - name: description
+            label: "Description"
+            type: string
+      - name: eyebrow
+        label: "Surtitre"
+        type: string
+      - name: title
+        label: "Titre"
+        type: string
+      - name: intro
+        label: "Introduction"
+        type: text
+      - name: cvLabel
+        label: "Lien CV"
+        type: string
+      - name: linkedinLabel
+        label: "Lien LinkedIn"
+        type: string
+      - name: columns
+        label: "En-têtes du tableau"
+        type: object
+        fields:
+          - name: period
+            label: "Période"
+            type: string
+          - name: role
+            label: "Fonction"
+            type: string
+          - name: summary
+            label: "En bref"
+            type: string
+      - name: timeline
+        label: "Frise"
+        type: object
+        list: true
+        fields:
+          - name: period
+            label: "Période"
+            type: string
+          - name: role
+            label: "Fonction"
+            type: string
+          - name: summary
+            label: "En bref"
+            type: string
+      - name: facts
+        label: "Formation et langues"
+        type: object
+        list: true
+        fields:
+          - name: label
+            label: "Libellé"
+            type: string
+          - name: text
+            label: "Texte"
+            type: text
+      - name: finalTitle
+        label: "Appel final : titre"
+        type: string
+      - name: finalCta
+        label: "Appel final : bouton"
+        type: string
+  - name: interventions_fr
+    label: "Interventions (FR)"
+    type: file
+    path: src/content/fr/interventions.json
+    format: json
+    fields:
+      - name: seo
+        label: "Référencement (SEO)"
+        type: object
+        fields:
+          - name: title
+            label: "Titre"
+            type: string
+          - name: description
+            label: "Description"
+            type: string
+      - name: eyebrow
+        label: "Surtitre"
+        type: string
+      - name: title
+        label: "Titre"
+        type: string
+      - name: intro
+        label: "Introduction"
+        type: text
+      - name: columns
+        label: "En-têtes du tableau"
+        type: object
+        fields:
+          - name: date
+            label: "Date affichée"
+            type: string
+          - name: source
+            label: "Média ou événement"
+            type: string
+          - name: format
+            label: "Format"
+            type: string
+          - name: topic
+            label: "Sujet"
+            type: string
+      - name: items
+        label: "Éléments"
+        type: object
+        list: true
+        fields:
+          - name: sortDate
+            label: "Date de tri (AAAA-MM)"
+            type: string
+          - name: date
+            label: "Date affichée"
+            type: string
+          - name: source
+            label: "Média ou événement"
+            type: string
+          - name: url
+            label: "Lien"
+            type: text
+          - name: format
+            label: "Format"
+            type: string
+          - name: topic
+            label: "Sujet"
+            type: string
+      - name: profilesLabel
+        label: "Profils : libellé"
+        type: string
+      - name: profiles
+        label: "Profils"
+        type: object
+        list: true
+        fields:
+          - name: name
+            label: "Nom"
+            type: string
+          - name: url
+            label: "Lien"
+            type: string
+      - name: finalTitle
+        label: "Appel final : titre"
+        type: string
+      - name: finalCta
+        label: "Appel final : bouton"
+        type: string
+  - name: interventions_en
+    label: "Interventions (EN)"
+    type: file
+    path: src/content/en/interventions.json
+    format: json
+    fields:
+      - name: seo
+        label: "Référencement (SEO)"
+        type: object
+        fields:
+          - name: title
+            label: "Titre"
+            type: string
+          - name: description
+            label: "Description"
+            type: string
+      - name: eyebrow
+        label: "Surtitre"
+        type: string
+      - name: title
+        label: "Titre"
+        type: string
+      - name: intro
+        label: "Introduction"
+        type: text
+      - name: columns
+        label: "En-têtes du tableau"
+        type: object
+        fields:
+          - name: date
+            label: "Date affichée"
+            type: string
+          - name: source
+            label: "Média ou événement"
+            type: string
+          - name: format
+            label: "Format"
+            type: string
+          - name: topic
+            label: "Sujet"
+            type: string
+      - name: items
+        label: "Éléments"
+        type: object
+        list: true
+        fields:
+          - name: sortDate
+            label: "Date de tri (AAAA-MM)"
+            type: string
+          - name: date
+            label: "Date affichée"
+            type: string
+          - name: source
+            label: "Média ou événement"
+            type: string
+          - name: url
+            label: "Lien"
+            type: text
+          - name: format
+            label: "Format"
+            type: string
+          - name: topic
+            label: "Sujet"
+            type: string
+      - name: profilesLabel
+        label: "Profils : libellé"
+        type: string
+      - name: profiles
+        label: "Profils"
+        type: object
+        list: true
+        fields:
+          - name: name
+            label: "Nom"
+            type: string
+          - name: url
+            label: "Lien"
+            type: string
+      - name: finalTitle
+        label: "Appel final : titre"
+        type: string
+      - name: finalCta
+        label: "Appel final : bouton"
+        type: string
+  - name: faq_fr
+    label: "FAQ (FR)"
+    type: file
+    path: src/content/fr/faq.json
+    format: json
+    fields:
+      - name: seo
+        label: "Référencement (SEO)"
+        type: object
+        fields:
+          - name: title
+            label: "Titre"
+            type: string
+          - name: description
+            label: "Description"
+            type: string
+      - name: eyebrow
+        label: "Surtitre"
+        type: string
+      - name: title
+        label: "Titre"
+        type: string
+      - name: intro
+        label: "Introduction"
+        type: string
+      - name: items
+        label: "Éléments"
+        type: object
+        list: true
+        fields:
+          - name: q
+            label: "Question"
+            type: string
+          - name: a
+            label: "Réponse"
+            type: text
+      - name: finalTitle
+        label: "Appel final : titre"
+        type: string
+      - name: finalCta
+        label: "Appel final : bouton"
+        type: string
+  - name: faq_en
+    label: "FAQ (EN)"
+    type: file
+    path: src/content/en/faq.json
+    format: json
+    fields:
+      - name: seo
+        label: "Référencement (SEO)"
+        type: object
+        fields:
+          - name: title
+            label: "Titre"
+            type: string
+          - name: description
+            label: "Description"
+            type: string
+      - name: eyebrow
+        label: "Surtitre"
+        type: string
+      - name: title
+        label: "Titre"
+        type: string
+      - name: intro
+        label: "Introduction"
+        type: string
+      - name: items
+        label: "Éléments"
+        type: object
+        list: true
+        fields:
+          - name: q
+            label: "Question"
+            type: string
+          - name: a
+            label: "Réponse"
+            type: text
+      - name: finalTitle
+        label: "Appel final : titre"
+        type: string
+      - name: finalCta
+        label: "Appel final : bouton"
+        type: string
+  - name: contact_fr
+    label: "Contact (FR)"
+    type: file
+    path: src/content/fr/contact.json
+    format: json
+    fields:
+      - name: seo
+        label: "Référencement (SEO)"
+        type: object
+        fields:
+          - name: title
+            label: "Titre"
+            type: string
+          - name: description
+            label: "Description"
+            type: string
+      - name: eyebrow
+        label: "Surtitre"
+        type: string
+      - name: title
+        label: "Titre"
+        type: string
+      - name: intro
+        label: "Introduction"
+        type: text
+      - name: places
+        label: "Villes"
+        type: string
+      - name: writeLabel
+        label: "Libellé e-mail"
+        type: string
+      - name: subjectsLabel
+        label: "Libellé des objets"
+        type: string
+      - name: subjects
+        label: "Objets"
+        type: object
+        list: true
+        fields:
+          - name: key
+            label: "Code (ne pas modifier)"
+            type: string
+          - name: label
+            label: "Libellé"
+            type: string
+  - name: contact_en
+    label: "Contact (EN)"
+    type: file
+    path: src/content/en/contact.json
+    format: json
+    fields:
+      - name: seo
+        label: "Référencement (SEO)"
+        type: object
+        fields:
+          - name: title
+            label: "Titre"
+            type: string
+          - name: description
+            label: "Description"
+            type: string
+      - name: eyebrow
+        label: "Surtitre"
+        type: string
+      - name: title
+        label: "Titre"
+        type: string
+      - name: intro
+        label: "Introduction"
+        type: text
+      - name: places
+        label: "Villes"
+        type: string
+      - name: writeLabel
+        label: "Libellé e-mail"
+        type: string
+      - name: subjectsLabel
+        label: "Libellé des objets"
+        type: string
+      - name: subjects
+        label: "Objets"
+        type: object
+        list: true
+        fields:
+          - name: key
+            label: "Code (ne pas modifier)"
+            type: string
+          - name: label
+            label: "Libellé"
+            type: string
+  - name: legal_fr
+    label: "Mentions légales (FR)"
+    type: file
+    path: src/content/fr/legal.json
+    format: json
+    fields:
+      - name: seo
+        label: "Référencement (SEO)"
+        type: object
+        fields:
+          - name: title
+            label: "Titre"
+            type: string
+          - name: description
+            label: "Description"
+            type: string
+      - name: title
+        label: "Titre"
+        type: string
+      - name: updated
+        label: "Date de mise à jour"
+        type: string
+      - name: sections
+        label: "Sections"
+        type: object
+        list: true
+        fields:
+          - name: title
+            label: "Titre"
+            type: string
+          - name: paragraphs
+            label: "Paragraphes"
+            type: text
+            list: true
+          - name: items
+            label: "Éléments"
+            type: string
+            list: true
+  - name: legal_en
+    label: "Mentions légales (EN)"
+    type: file
+    path: src/content/en/legal.json
+    format: json
+    fields:
+      - name: seo
+        label: "Référencement (SEO)"
+        type: object
+        fields:
+          - name: title
+            label: "Titre"
+            type: string
+          - name: description
+            label: "Description"
+            type: string
+      - name: title
+        label: "Titre"
+        type: string
+      - name: updated
+        label: "Date de mise à jour"
+        type: string
+      - name: sections
+        label: "Sections"
+        type: object
+        list: true
+        fields:
+          - name: title
+            label: "Titre"
+            type: string
+          - name: paragraphs
+            label: "Paragraphes"
+            type: text
+            list: true
+          - name: items
+            label: "Éléments"
+            type: string
+            list: true
+  - name: privacy_fr
+    label: "Confidentialité (FR)"
+    type: file
+    path: src/content/fr/privacy.json
+    format: json
+    fields:
+      - name: seo
+        label: "Référencement (SEO)"
+        type: object
+        fields:
+          - name: title
+            label: "Titre"
+            type: string
+          - name: description
+            label: "Description"
+            type: string
+      - name: title
+        label: "Titre"
+        type: string
+      - name: updated
+        label: "Date de mise à jour"
+        type: string
+      - name: sections
+        label: "Sections"
+        type: object
+        list: true
+        fields:
+          - name: title
+            label: "Titre"
+            type: string
+          - name: paragraphs
+            label: "Paragraphes"
+            type: text
+            list: true
+          - name: items
+            label: "Éléments"
+            type: string
+            list: true
+  - name: privacy_en
+    label: "Confidentialité (EN)"
+    type: file
+    path: src/content/en/privacy.json
+    format: json
+    fields:
+      - name: seo
+        label: "Référencement (SEO)"
+        type: object
+        fields:
+          - name: title
+            label: "Titre"
+            type: string
+          - name: description
+            label: "Description"
+            type: string
+      - name: title
+        label: "Titre"
+        type: string
+      - name: updated
+        label: "Date de mise à jour"
+        type: string
+      - name: sections
+        label: "Sections"
+        type: object
+        list: true
+        fields:
+          - name: title
+            label: "Titre"
+            type: string
+          - name: paragraphs
+            label: "Paragraphes"
+            type: text
+            list: true
+          - name: items
+            label: "Éléments"
+            type: string
+            list: true

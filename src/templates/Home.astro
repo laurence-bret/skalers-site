@@ -1,0 +1,89 @@
+---
+// Accueil, fidèle à dossier-reprise/maquette/Main.dc.html. Textes : src/content/<langue>/home.json.
+import { Image } from 'astro:assets';
+import Base from '../layouts/Base.astro';
+import Signe from '../components/Signe.astro';
+import Quotes from '../components/Quotes.astro';
+import portrait from '../assets/portrait-laurence-bret-stern.jpg';
+import { href, type Lang } from '../i18n';
+import { getContent } from '../content';
+import { person, organization, website } from '../schema';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const c = getContent(lang, 'home');
+---
+<Base title={c.seo.title} description={c.seo.description} lang={lang} page="home" jsonLd={[person(lang, portrait.src), organization(), website()]}>
+  <section class="hero wrap">
+    <div class="hero-text">
+      <p class="eyebrow">{c.eyebrow}</p>
+      <h1 lang="en">Skills+Scale=Sk<Signe class="h1-signe" label="A" />le<br />The right skills, <br />at the right scale,<br />for a compounding growth</h1>
+      <p class="hero-sub">{c.subtitle}</p>
+      <div class="ctas">
+        <a href={href('contact', lang, '?objet=mandat')} class="btn btn-accent">{c.ctaPrimary}</a>
+        <a href={href('parcours', lang)} class="btn btn-outline">{c.ctaSecondary}</a>
+      </div>
+    </div>
+    <Image src={portrait} alt={c.portraitAlt} class="portrait" widths={[400, 800]} sizes="(max-width: 720px) 100vw, 400px" loading="eager" fetchpriority="high" />
+  </section>
+
+  <section class="stats" aria-label={c.statsLabel}>
+    <dl class="wrap stats-grid">
+      {c.stats.map((s: any) => (<div class="stat"><dt>{s.label}</dt><dd>{s.value}</dd></div>))}
+    </dl>
+  </section>
+
+  <section class="apport wrap" aria-labelledby="apport-titre">
+    <div class="section-head">
+      <h2 id="apport-titre" class="h2">{c.bringTitle}</h2>
+      <a href={href('board', lang)} class="more">{c.bringLink}</a>
+    </div>
+    <ol class="cards">
+      {c.bring.map((a: string, i: number) => (
+        <li class="card"><span class="card-num" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span><h3>{a}</h3></li>
+      ))}
+    </ol>
+  </section>
+
+  <section class="refs" aria-labelledby="refs-titre">
+    <div class="wrap refs-inner">
+      <div class="section-head">
+        <h2 id="refs-titre" class="h2">{c.refsTitle}</h2>
+        <p class="refs-intro">{c.refsIntro}</p>
+      </div>
+      <ul class="refs-grid">
+        {c.refs.map((r: any) => (
+          <li class:list={['ref', { 'ref-wide': r.wide }]}><span class="ref-cat">{r.category}</span><span class="ref-names">{r.names}</span></li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <section class="accomp wrap" aria-labelledby="accomp-titre">
+    <div class="accomp-text">
+      <p class="eyebrow">{c.leadEyebrow}</p>
+      <h2 id="accomp-titre" class="h2">{c.leadTitle}</h2>
+      <p>{c.leadText}</p>
+      <a href={href('conseil', lang)} class="more">{c.leadLink}</a>
+    </div>
+    <ul class="voies">
+      {c.ways.map((v: any) => (<li class="voie"><span class="voie-name">{v.name}</span><span class="voie-desc">{v.text}</span></li>))}
+    </ul>
+  </section>
+
+  <section class="quotes" aria-labelledby="quotes-titre">
+    <div class="wrap quotes-inner">
+      <h2 id="quotes-titre" class="h2">{c.quotesTitle}</h2>
+      <Quotes quotes={c.quotes} lang={lang} />
+      <ul class="press" aria-label={c.pressLabel}>
+        <li class="press-label" aria-hidden="true">{c.pressLabel}</li>
+        {c.press.map((p: any) => <li><a href={p.url} rel="noopener" target="_blank">{p.name}</a></li>)}
+      </ul>
+    </div>
+  </section>
+
+  <section class="final wrap" aria-labelledby="final-titre">
+    <h2 id="final-titre">{c.finalTitle}</h2>
+    <a href={href('contact', lang)} class="btn btn-accent btn-lg">{c.finalCta}</a>
+  </section>
+</Base>

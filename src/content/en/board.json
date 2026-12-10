@@ -1,0 +1,84 @@
+{
+  "seo": {
+    "title": "Non-Executive Director, Laurence Bret-Stern",
+    "description": "UK board roles since 2015, emlyon governance certificate. International expansion, profitable growth, leadership teams."
+  },
+  "eyebrow": "Board",
+  "title": "Independent Non-Executive Director",
+  "intro": "Since 2015, I have served on the boards of growth companies in the UK. I bring 25 years of operational leadership in international groups and governance training (Objectif Conseil d'Administration, emlyon business school).",
+  "bringTitle": "What I bring to a board",
+  "bring": [
+    {
+      "title": "International expansion",
+      "text": "Review of expansion and go-to-market strategy. I launched LinkedIn in six countries and led teams across ten."
+    },
+    {
+      "title": "Profitable growth",
+      "text": "Performance management and operating discipline, from plan to P&L."
+    },
+    {
+      "title": "Leadership team",
+      "text": "Recruitment and assessment of executives, organisation, company culture."
+    },
+    {
+      "title": "Digital transformation",
+      "text": "Helping established businesses adapt to digital and AI."
+    }
+  ],
+  "rolesTitle": "Board roles",
+  "columns": {
+    "company": "Company",
+    "sector": "Sector, country",
+    "role": "Role",
+    "contribution": "Contribution"
+  },
+  "roles": [
+    {
+      "company": "Kite Insights",
+      "sector": "CSR consulting and communications, UK",
+      "role": "Non-Executive Director, since 2024",
+      "contribution": "Profitable growth and operating discipline"
+    },
+    {
+      "company": "EMC3",
+      "sector": "Events, UK",
+      "role": "Board Member, since 2022",
+      "contribution": "Culture and organisation"
+    },
+    {
+      "company": "OneRagtime",
+      "sector": "Venture capital, UK",
+      "role": "Non-Executive Director, 2015-2021",
+      "contribution": "Compliance"
+    },
+    {
+      "company": "ANDigital",
+      "sector": "IT services, UK",
+      "role": "Board Member, 2015-2017",
+      "contribution": "Structuring and international expansion: revenue from £6M to £43M"
+    }
+  ],
+  "notes": [
+    {
+      "label": "Executive mandate",
+      "text": "Managing Director and corporate officer of Mountain Path SAS since 2020."
+    },
+    {
+      "label": "Lagardère SCA (2020)",
+      "text": "Candidate for the Supervisory Board, recommended by Amber Capital. Six months of in-depth work on the group's governance, strategy and shareholder issues."
+    },
+    {
+      "label": "Investments",
+      "text": "Early-stage investor in PhantomBuster, Homa Games, Dift and ANDigital. Partner in Snö Eternelle (cosmetics) since 2019."
+    }
+  ],
+  "seekTitle": "Boards I am looking to join",
+  "seek": [
+    "Established companies going through transition or international expansion: mid-caps, family-owned groups, listed SMEs.",
+    "Growth-stage scale-ups.",
+    "In France, the UK, Switzerland and Belgium."
+  ],
+  "cvLabel": "Download my CV (PDF)",
+  "finalTitle": "Building or renewing a board?",
+  "finalCta": "Let's talk"
+}

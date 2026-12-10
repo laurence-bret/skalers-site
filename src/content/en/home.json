@@ -1,0 +1,129 @@
+{
+  "seo": {
+    "title": "Laurence Bret-Stern, hyper-growth experience for your board",
+    "description": "Former LinkedIn EMEA and Pipedrive CRO, I help boards drive international growth. UK, France, Switzerland, Belgium."
+  },
+  "eyebrow": "Laurence Bret-Stern · Former LinkedIn EMEA · Former CRO, Pipedrive",
+  "subtitle": "Economies of scale, key skills, an aligned organisation: the foundations of efficient growth. From LinkedIn EMEA to Pipedrive, I built them from the inside. Today, I bring them to boards and executive committees.",
+  "ctaPrimary": "Discuss a board role",
+  "ctaSecondary": "Explore my career",
+  "portraitAlt": "Portrait of Laurence Bret-Stern",
+  "statsLabel": "Key figures",
+  "stats": [
+    {
+      "value": "$14M → $1B",
+      "label": "LinkedIn EMEA revenue growth (2010-2017)"
+    },
+    {
+      "value": "6 countries",
+      "label": "LinkedIn launches: France, Germany, Italy, Spain, Sweden, UAE"
+    },
+    {
+      "value": "$35M → $55M",
+      "label": "Pipedrive revenue growth as CRO (2017-2018)"
+    }
+  ],
+  "bringTitle": "What I bring to a board",
+  "bringLink": "My board roles →",
+  "bring": [
+    "International expansion and go-to-market",
+    "Profitable growth and operating discipline",
+    "Alignment, organisation and culture",
+    "Digital and AI transformation of established businesses"
+  ],
+  "refsTitle": "They trusted me",
+  "refsIntro": "Every year, I work with the executive committees of around fifty companies, including a third of the CAC 40.",
+  "refs": [
+    {
+      "category": "Professional services",
+      "names": "EY · Deloitte · PwC"
+    },
+    {
+      "category": "Banking and finance",
+      "names": "BNP Paribas · Société Générale · Arval"
+    },
+    {
+      "category": "Consumer goods",
+      "names": "L'Oréal · LVMH · Carrefour · Kiabi · Club Med"
+    },
+    {
+      "category": "Industry and energy",
+      "names": "TotalEnergies · Schneider Electric · Porsche · Safran · Bouygues"
+    },
+    {
+      "category": "Media and services",
+      "names": "Orange · Canal+ · Warner · JCDecaux · La Poste"
+    },
+    {
+      "category": "Business schools",
+      "names": "HEC Paris · Wharton"
+    },
+    {
+      "category": "Scale-ups",
+      "names": "Brevo · Leapwork · GetAccept · Proofpoint · PhantomBuster",
+      "wide": true
+    }
+  ],
+  "leadEyebrow": "Developing leadership teams",
+  "leadTitle": "Your skills, your scale",
+  "leadText": "A company scales when its leadership team scales with it. With Mountain Path, I take executive committees into the high mountains to work on decision-making and leadership under uncertainty. I also train executives with Pollen and speak at conferences.",
+  "leadLink": "Advisory and speaking →",
+  "ways": [
+    {
+      "name": "Mountain Path",
+      "text": "Executive and management committee offsites, around thirty companies a year"
+    },
+    {
+      "name": "Pollen",
+      "text": "1,000+ managers trained, 4.9/5 satisfaction"
+    },
+    {
+      "name": "Skalers",
+      "text": "Go-to-market advisory for Series B and C scale-ups"
+    },
+    {
+      "name": "Speaking",
+      "text": "Women's Forum, Latitude59, SaaStock, Les Sommets"
+    }
+  ],
+  "quotesTitle": "What they say",
+  "quotes": [
+    {
+      "text": "Laurence's insight and experience have allowed Brevo to advance on many important topics such as brand identity, marketing strategy and pricing.",
+      "author": "Armand Thiberge · Founder & CEO, Brevo"
+    },
+    {
+      "text": "I was really amazed by the impact Laurence showed in only 2 days.",
+      "author": "Christian Brink Frederiksen · CEO, Leapwork"
+    },
+    {
+      "text": "A session fully aligned with the challenges we will have to tackle in the coming months.",
+      "author": "Executive, major French bank (translated from French)"
+    }
+  ],
+  "pressLabel": "Featured in",
+  "press": [
+    {
+      "name": "Les Echos",
+      "url": "https://www.lesechos.fr/idees-debats/leadership-management/revenir-a-un-leadership-radical-pour-aborder-les-difficultes-avec-les-bons-ancrages-quand-une-mutation-anthropologique-embarque-dirigeants-et-ia-2245075"
+    },
+    {
+      "name": "emlyon",
+      "url": "https://em-lyon.com/fr/executive/portraits/laurence-bret-stern"
+    },
+    {
+      "name": "daphni",
+      "url": "https://www.youtube.com/watch?v=Egcza9C25EE"
+    },
+    {
+      "name": "Les Sommets",
+      "url": "https://www.les-sommets.fr/speakers/laurence-brest-stern/"
+    },
+    {
+      "name": "Pollen",
+      "url": "https://pollen.fr/blog/leadership-incertitude-haute-montagne"
+    }
+  ],
+  "finalTitle": "Looking for an international, hands‑on board member?",
+  "finalCta": "Let's talk"
+}

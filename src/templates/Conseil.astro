@@ -1,0 +1,39 @@
+---
+// Accompagnement : Mountain Path, Pollen, Skalers. Textes : src/content/<langue>/conseil.json.
+import Base from '../layouts/Base.astro';
+import PageHead from '../components/PageHead.astro';
+import FinalCta from '../components/FinalCta.astro';
+import Quotes from '../components/Quotes.astro';
+import { href, type Lang } from '../i18n';
+import { getContent } from '../content';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const c = getContent(lang, 'conseil');
+---
+<Base title={c.seo.title} description={c.seo.description} lang={lang} page="conseil">
+  <PageHead eyebrow={c.eyebrow} title={c.title} intro={c.intro} />
+  {c.sections.map((s: any, i: number) => (
+    <section class:list={['block wrap', { 'block-line': i > 0 }]}>
+      <div class="split">
+        <h2 class="h2 h2-md">{s.title}</h2>
+        <div class="split-body">
+          <p>{s.text}</p>
+          {s.clients && <p class="clients"><span class="label">{s.clientsLabel}</span>{s.clients}</p>}
+        </div>
+      </div>
+      {s.quotes.length > 0 && (
+        <div class="sub-quotes">
+          {s.quotesLabel && <p class="label">{s.quotesLabel}</p>}
+          <Quotes quotes={s.quotes} lang={lang} small />
+        </div>
+      )}
+    </section>
+  ))}
+  <section class="block wrap block-line">
+    <div class="split">
+      <h2 class="h2 h2-md">{c.speakingTitle}</h2>
+      <div class="split-body"><p>{c.speakingText}</p><a href={href('conferences', lang)} class="more">{c.speakingLink}</a></div>
+    </div>
+  </section>
+  <FinalCta title={c.finalTitle} cta={c.finalCta} href={href('contact', lang, '?objet=conseil')} />
+</Base>

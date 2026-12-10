@@ -1,0 +1,8 @@
+---
+interface Props { title: string; cta: string; href: string; big?: boolean }
+const { title, cta, href, big = false } = Astro.props;
+---
+<section class:list={['final wrap', { 'final-sm': !big }]}>
+  <h2>{title}</h2>
+  <a href={href} class="btn btn-accent btn-lg">{cta}</a>
+</section>

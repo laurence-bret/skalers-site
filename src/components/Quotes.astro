@@ -1,0 +1,14 @@
+---
+import type { Lang } from '../i18n';
+interface Props { quotes: { text: string; author?: string }[]; lang: Lang; small?: boolean }
+const { quotes, lang, small = false } = Astro.props;
+const [open, close] = lang === 'fr' ? ['« ', ' »'] : ['“', '”'];
+---
+<div class:list={['quotes-grid', { 'quotes-sm': small }]}>
+  {quotes.map((q) => (
+    <figure class="quote">
+      <blockquote><p>{open}{q.text}{close}</p></blockquote>
+      {q.author && <figcaption>{q.author}</figcaption>}
+    </figure>
+  ))}
+</div>

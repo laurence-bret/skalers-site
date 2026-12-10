@@ -1,0 +1,42 @@
+---
+import Signe from './Signe.astro';
+import LangSwitch from './LangSwitch.astro';
+import { href, ui, type Lang, type RouteKey } from '../i18n';
+interface Props { lang: Lang; page?: RouteKey }
+const { lang, page } = Astro.props;
+const t = ui[lang];
+const nav = [
+  { href: href('board', lang), label: t.nav.board, key: 'board' },
+  { href: href('conseil', lang), label: t.nav.conseil, key: 'conseil' },
+  { href: href('parcours', lang), label: t.nav.parcours, key: 'parcours' },
+  { href: href('interventions', lang), label: t.nav.interventions, key: 'interventions' },
+];
+const current = (key?: string) => key && (page === key || (key === 'conseil' && page === 'conferences'));
+---
+<header class="site-header wrap">
+  <a href={href('home', lang)} class="logo" aria-label={t.homeLabel}>SK<Signe class="logo-signe" />LERS</a>
+  <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">
+    <span class="menu-icon" aria-hidden="true"><span></span><span></span><span></span></span>
+    <span class="sr-only">{t.menu}</span>
+  </button>
+  <nav id="main-nav" class="main-nav" aria-label={t.navLabel}>
+    {nav.map((item) => <a href={item.href} aria-current={current(item.key) ? 'page' : undefined}>{item.label}</a>)}
+    <LangSwitch lang={lang} page={page} />
+    <a href={href('contact', lang)} class="btn btn-dark btn-sm">{t.nav.contact}</a>
+  </nav>
+</header>
+<script>
+  const btn = document.querySelector<HTMLButtonElement>('.menu-toggle');
+  const nav = document.getElementById('main-nav');
+  if (btn && nav) {
+    const set = (open: boolean) => {
+      btn.setAttribute('aria-expanded', String(open));
+      nav.classList.toggle('is-open', open);
+      document.body.classList.toggle('menu-open', open);
+    };
+    btn.addEventListener('click', () => set(btn.getAttribute('aria-expanded') !== 'true'));
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') set(false); });
+    nav.addEventListener('click', (e) => { if ((e.target as HTMLElement).closest('a')) set(false); });
+    matchMedia('(min-width: 721px)').addEventListener('change', (e) => { if (e.matches) set(false); });
+  }
+</script>

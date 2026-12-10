@@ -1,0 +1,70 @@
+{
+  "seo": {
+    "title": "Parcours de Laurence Bret-Stern : LinkedIn, Pipedrive, AOL",
+    "description": "30 ans de croissance d'entreprises en France, au Royaume-Uni, aux États-Unis et aux Pays-Bas."
+  },
+  "eyebrow": "Parcours",
+  "title": "30 ans à faire grandir des entreprises",
+  "intro": "Du télécom à la tech, puis des conseils d'administration à la haute montagne, j'ai travaillé aux États-Unis, au Royaume-Uni, aux Pays-Bas, en Estonie et en France.",
+  "cvLabel": "Télécharger le CV (PDF)",
+  "linkedinLabel": "Voir mon profil LinkedIn",
+  "columns": {
+    "period": "Période",
+    "role": "Fonction",
+    "summary": "En bref"
+  },
+  "timeline": [
+    {
+      "period": "Depuis 2020",
+      "role": "Mountain Path, associée puis directrice générale (Chamonix)",
+      "summary": "Leadership des comités de direction en haute montagne"
+    },
+    {
+      "period": "Depuis 2025",
+      "role": "Pollen, formatrice",
+      "summary": "Plus de 1 000 cadres formés, 4,9/5"
+    },
+    {
+      "period": "2018-2020",
+      "role": "Skalers, fondatrice (Londres)",
+      "summary": "Conseil aux scale-ups série B et C"
+    },
+    {
+      "period": "2017-2018",
+      "role": "Pipedrive, Chief Revenue Officer (Londres)",
+      "summary": "CA de 35 M$ à 55 M$, ARPU +30 %, 75 personnes, série C"
+    },
+    {
+      "period": "2010-2017",
+      "role": "LinkedIn, Senior Marketing Director EMEA et LATAM",
+      "summary": "CA EMEA de 14 M$ à 1 Md$, lancement dans 6 pays dont la France (2011), 35 personnes dans 10 pays"
+    },
+    {
+      "period": "2008-2010",
+      "role": "Silentale, CMO (Paris)",
+      "summary": "Lancement d'un service d'agrégation de données"
+    },
+    {
+      "period": "2002-2008",
+      "role": "AOL, directrice marketing Europe (Paris)",
+      "summary": "Passage de l'abonnement à la publicité digitale, lancement du haut débit"
+    },
+    {
+      "period": "1991-2001",
+      "role": "Euronet Internet, France Télécom North America, France Télécom R&D",
+      "summary": "Marketing, développement commercial, analyse financière"
+    }
+  ],
+  "facts": [
+    {
+      "label": "Formation",
+      "text": "Université Paris Dauphine (Master Finance, DESS Médias et Télécoms). emlyon business school (Certificat en gouvernance, Objectif Conseil d'Administration)."
+    },
+    {
+      "label": "Langues",
+      "text": "Français (langue maternelle), anglais (courant)."
+    }
+  ],
+  "finalTitle": "Vous cherchez une administratrice internationale et opérationnelle ?",
+  "finalCta": "Parlons-en"
+}

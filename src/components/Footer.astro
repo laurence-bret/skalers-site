@@ -1,0 +1,20 @@
+---
+import LangSwitch from './LangSwitch.astro';
+import { href, asset, ui, LINKEDIN, type Lang, type RouteKey } from '../i18n';
+interface Props { lang: Lang; page?: RouteKey }
+const { lang, page } = Astro.props;
+const t = ui[lang].footer;
+---
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <span class="footer-sig">Skills + Scale = SKALE</span>
+    <div class="footer-links">
+      <a href={href('faq', lang)}>{t.faq}</a>
+      <a href={asset(ui[lang].cv)} target="_blank" rel="noopener">{t.cv}</a>
+      <a href={LINKEDIN} rel="noopener" target="_blank">LinkedIn</a>
+      <a href={href('legal', lang)}>{t.legal}</a>
+      <a href={href('privacy', lang)}>{t.privacy}</a>
+      <LangSwitch lang={lang} page={page} />
+    </div>
+  </div>
+</footer>

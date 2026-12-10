@@ -1,0 +1,27 @@
+---
+// Mentions légales et confidentialité. Textes : src/content/<langue>/legal.json et privacy.json.
+import Base from '../layouts/Base.astro';
+import PageHead from '../components/PageHead.astro';
+import { type Lang } from '../i18n';
+import { getContent } from '../content';
+interface Props { lang: Lang; which: 'legal' | 'privacy' }
+const { lang, which } = Astro.props;
+const c = getContent(lang, which);
+const linkify = (s: string) => s
+  .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+  .replace(/contact@skalers\.co/g, '<a href="mailto:contact@skalers.co">contact@skalers.co</a>')
+  .replace(/(https:\/\/[^\s)]+)/g, '<a href="$1" target="_blank" rel="noopener">$1</a>');
+---
+<Base title={c.seo.title} description={c.seo.description} lang={lang} page={which}>
+  <PageHead title={c.title} />
+  <section class="block wrap prose">
+    {c.sections.map((s: any) => (
+      <>
+        <h2>{s.title}</h2>
+        {s.paragraphs.map((p: string) => <p set:html={linkify(p)} />)}
+        {s.items.length > 0 && <ul>{s.items.map((i: string) => <li set:html={linkify(i)} />)}</ul>}
+      </>
+    ))}
+    {c.updated && <p class="muted">{c.updated}</p>}
+  </section>
+</Base>

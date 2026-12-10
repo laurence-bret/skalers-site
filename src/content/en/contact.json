@@ -1,0 +1,30 @@
+{
+  "seo": {
+    "title": "Contact Laurence Bret-Stern",
+    "description": "Board role, leadership offsite or talk: let's talk."
+  },
+  "eyebrow": "Contact",
+  "title": "Let's talk about your board or your leadership team",
+  "intro": "A board role, a leadership offsite or a talk? Tell me in a few lines what you have in mind. I reply personally.",
+  "places": "Chamonix, Paris",
+  "writeLabel": "Write to me",
+  "subjectsLabel": "Or pick the subject of your message",
+  "subjects": [
+    {
+      "key": "mandat",
+      "label": "Board role"
+    },
+    {
+      "key": "conseil",
+      "label": "Advisory and offsite"
+    },
+    {
+      "key": "conference",
+      "label": "Speaking"
+    },
+    {
+      "key": "presse",
+      "label": "Press"
+    }
+  ]
+}

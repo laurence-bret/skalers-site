@@ -1,0 +1,21 @@
+---
+// FAQ, rédigée pour être citée par Google et les moteurs IA (balisage FAQPage). Textes : src/content/<langue>/faq.json.
+import Base from '../layouts/Base.astro';
+import PageHead from '../components/PageHead.astro';
+import FinalCta from '../components/FinalCta.astro';
+import { href, type Lang } from '../i18n';
+import { getContent } from '../content';
+import { faqPage } from '../schema';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const c = getContent(lang, 'faq');
+---
+<Base title={c.seo.title} description={c.seo.description} lang={lang} page="faq" jsonLd={[faqPage(c.items, lang)]}>
+  <PageHead eyebrow={c.eyebrow} title={c.title} intro={c.intro} />
+  <section class="block wrap">
+    <dl class="faq">
+      {c.items.map((i: any) => (<div class="faq-item"><dt>{i.q}</dt><dd>{i.a}</dd></div>))}
+    </dl>
+  </section>
+  <FinalCta title={c.finalTitle} cta={c.finalCta} href={href('contact', lang)} />
+</Base>

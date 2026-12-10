@@ -1,0 +1,36 @@
+---
+// Interventions et presse. Textes : src/content/<langue>/interventions.json (triées par sortDate, AAAA-MM).
+import Base from '../layouts/Base.astro';
+import PageHead from '../components/PageHead.astro';
+import FinalCta from '../components/FinalCta.astro';
+import { href, type Lang } from '../i18n';
+import { getContent } from '../content';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const c = getContent(lang, 'interventions');
+const items = [...c.items].sort((a: any, b: any) => b.sortDate.localeCompare(a.sortDate));
+---
+<Base title={c.seo.title} description={c.seo.description} lang={lang} page="interventions">
+  <PageHead eyebrow={c.eyebrow} title={c.title} intro={c.intro} />
+  <section class="block wrap">
+    <div class="table-wrap">
+      <table class="table stack">
+        <thead><tr><th scope="col">{c.columns.date}</th><th scope="col">{c.columns.source}</th><th scope="col">{c.columns.format}</th><th scope="col">{c.columns.topic}</th></tr></thead>
+        <tbody>
+          {items.map((r: any) => (
+            <tr>
+              <td data-l={c.columns.date} class="nowrap">{r.date}</td>
+              <td data-l={c.columns.source}>{r.url ? <a href={r.url} target="_blank" rel="noopener">{r.source}</a> : r.source}</td>
+              <td data-l={c.columns.format}>{r.format}</td>
+              <td data-l={c.columns.topic}>{r.topic}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+    <p class="clients"><span class="label">{c.profilesLabel}</span>
+      {c.profiles.map((p: any, i: number) => (<>{i > 0 && ' · '}<a href={p.url} target="_blank" rel="noopener">{p.name}</a></>))}
+    </p>
+  </section>
+  <FinalCta title={c.finalTitle} cta={c.finalCta} href={href('contact', lang, '?objet=presse')} />
+</Base>

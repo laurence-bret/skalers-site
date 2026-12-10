@@ -1,0 +1,31 @@
+---
+// Parcours : frise, formation, CV à télécharger et lien LinkedIn (décision de Laurence, 10/12/2026). Textes : src/content/<langue>/parcours.json.
+import Base from '../layouts/Base.astro';
+import PageHead from '../components/PageHead.astro';
+import FinalCta from '../components/FinalCta.astro';
+import { href, asset, ui, LINKEDIN, type Lang } from '../i18n';
+import { getContent } from '../content';
+import { person } from '../schema';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const c = getContent(lang, 'parcours');
+---
+<Base title={c.seo.title} description={c.seo.description} lang={lang} page="parcours" jsonLd={[person(lang)]}>
+  <PageHead eyebrow={c.eyebrow} title={c.title} intro={c.intro}>
+    <div class="ctas">
+      <a href={asset(ui[lang].cv)} class="btn btn-accent" target="_blank" rel="noopener">{c.cvLabel}</a>
+      <a href={LINKEDIN} class="btn btn-outline" target="_blank" rel="noopener">{c.linkedinLabel}</a>
+    </div>
+  </PageHead>
+  <section class="block wrap">
+    <ol class="timeline">
+      {c.timeline.map((t: any) => (
+        <li><span class="tl-period">{t.period}</span><div><h2 class="tl-role">{t.role}</h2><p>{t.summary}</p></div></li>
+      ))}
+    </ol>
+    <dl class="notes">
+      {c.facts.map((n: any) => (<div><dt>{n.label}</dt><dd>{n.text}</dd></div>))}
+    </dl>
+  </section>
+  <FinalCta title={c.finalTitle} cta={c.finalCta} href={href('contact', lang, '?objet=mandat')} />
+</Base>

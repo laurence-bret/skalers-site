@@ -1,0 +1,11 @@
+---
+import Base from '../layouts/Base.astro';
+import { href } from '../i18n';
+---
+<Base title="Page introuvable · Skalers" description="Cette page n'existe pas." lang="fr" noindex>
+  <section class="final wrap">
+    <h2>Page introuvable</h2>
+    <p class="lead">Cette page n'existe pas ou a changé d'adresse. <span lang="en">This page does not exist.</span></p>
+    <div class="ctas"><a href={href('home', 'fr')} class="btn btn-accent">Retour à l'accueil</a><a href={href('home', 'en')} class="btn btn-outline" lang="en">English home</a></div>
+  </section>
+</Base>

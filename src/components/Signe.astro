@@ -1,0 +1,14 @@
+---
+// Le signe Skalers : carré bleu + A/flèche blanc (logo-skalers-signe.svg).
+interface Props { label?: string; class?: string; size?: number }
+const { label, class: cls, size } = Astro.props;
+---
+<svg
+  viewBox="0 0 72 72"
+  class:list={['signe', cls]}
+  width={size}
+  height={size}
+  role={label ? 'img' : undefined}
+  aria-label={label}
+  aria-hidden={label ? undefined : 'true'}
+><rect width="72" height="72" fill="var(--accent)"></rect><path d="M14 58 L36 14 L58 58" fill="none" stroke="#FFFFFF" stroke-width="10"></path></svg>
