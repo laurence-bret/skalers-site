@@ -4,7 +4,7 @@
     "description": "Former LinkedIn EMEA and Pipedrive CRO, I help boards drive international growth. UK, France, Switzerland, Belgium."
   },
   "eyebrow": "Laurence Bret-Stern · Former LinkedIn EMEA · Former CRO, Pipedrive",
-  "subtitle": "Economies of scale, key skills, an aligned organisation: the foundations of efficient growth. From LinkedIn EMEA to Pipedrive, I built them from the inside. Today, I bring them to boards and executive committees.",
+  "subtitle": "Economies of scale, key skills, an aligned organisation: the foundations of efficient growth. From LinkedIn EMEA to Pipedrive, I built them from the inside. Today, I now share my expertise and my tools with boards and executive committees.",
   "ctaPrimary": "Discuss a board role",
   "ctaSecondary": "Explore my career",
   "portraitAlt": "Portrait of Laurence Bret-Stern",
@@ -36,27 +36,33 @@
   "refs": [
     {
       "category": "Professional services",
-      "names": "EY · Deloitte · PwC"
+      "names": "EY · Deloitte · PwC",
+      "wide": false
     },
     {
       "category": "Banking and finance",
-      "names": "BNP Paribas · Société Générale · Arval"
+      "names": "BNP Paribas · Société Générale · Arval",
+      "wide": false
     },
     {
       "category": "Consumer goods",
-      "names": "L'Oréal · LVMH · Carrefour · Kiabi · Club Med"
+      "names": "L'Oréal · LVMH · Carrefour · Kiabi · Club Med",
+      "wide": false
     },
     {
       "category": "Industry and energy",
-      "names": "TotalEnergies · Schneider Electric · Porsche · Safran · Bouygues"
+      "names": "TotalEnergies · Schneider Electric · Porsche · Safran · Bouygues",
+      "wide": false
     },
     {
       "category": "Media and services",
-      "names": "Orange · Canal+ · Warner · JCDecaux · La Poste"
+      "names": "Orange · Canal+ · Warner · JCDecaux · La Poste",
+      "wide": false
     },
     {
       "category": "Business schools",
-      "names": "HEC Paris · Wharton"
+      "names": "HEC Paris · Wharton",
+      "wide": false
     },
     {
       "category": "Scale-ups",
