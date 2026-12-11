@@ -1,10 +1,10 @@
 {
   "seo": {
     "title": "Laurence Bret-Stern, l'hypercroissance au service des boards",
-    "description": "Ex-LinkedIn EMEA et CRO Pipedrive, j'aide les conseils à réussir leur croissance internationale. France, Royaume-Uni, Suisse, Belgique."
+    "description": "Ex-LinkedIn EMEA et CRO Pipedrive, j'aide les conseils et les comex à réussir leur croissance internationale. France, Royaume-Uni, Suisse, Belgique."
   },
   "eyebrow": "Laurence Bret-Stern · Ex-LinkedIn EMEA · Ex-CRO Pipedrive",
-  "subtitle": "Effets d'échelle, compétences clés, organisation alignée : les fondations d'une croissance efficiente. De LinkedIn EMEA à Pipedrive, je les ai bâties de l'intérieur. Aujourd'hui, je les apporte aux conseils d'administration et aux comités de direction.",
+  "subtitle": "Effets d'échelle, compétences clés, organisation alignée : les fondations d'une croissance efficiente. De LinkedIn EMEA à Pipedrive, je les ai bâties de l'intérieur. Aujourd'hui, je partage cette expérience et mes outisl avec les conseils d'administration et les comités de direction.",
   "ctaPrimary": "Échanger sur un mandat",
   "ctaSecondary": "Découvrir mon parcours",
   "portraitAlt": "Portrait de Laurence Bret-Stern",
@@ -27,7 +27,7 @@
   "bringLink": "Mes mandats →",
   "bring": [
     "Expansion internationale et go-to-market",
-    "Croissance rentable et discipline opérationnelle",
+    "Croissance efficiente et discipline opérationnelle",
     "Alignement, organisation et culture",
     "Transformation digitale et IA des entreprises établies"
   ],
@@ -36,27 +36,33 @@
   "refs": [
     {
       "category": "Conseil",
-      "names": "EY · Deloitte · PwC"
+      "names": "EY · Deloitte · PwC",
+      "wide": false
     },
     {
       "category": "Banque et finance",
-      "names": "BNP Paribas · Société Générale · Arval"
+      "names": "BNP Paribas · Société Générale · Arval",
+      "wide": false
     },
     {
       "category": "Grande consommation",
-      "names": "L'Oréal · LVMH · Carrefour · Kiabi · Club Med"
+      "names": "L'Oréal · LVMH · Carrefour · Kiabi · Club Med",
+      "wide": false
     },
     {
       "category": "Industrie et énergie",
-      "names": "TotalEnergies · Schneider Electric · Porsche · Safran · Bouygues"
+      "names": "TotalEnergies · Schneider Electric · Porsche · Safran · Bouygues",
+      "wide": false
     },
     {
       "category": "Médias et services",
-      "names": "Orange · Canal+ · Warner · JCDecaux · La Poste"
+      "names": "Orange · Canal+ · Warner · JCDecaux · La Poste",
+      "wide": false
     },
     {
       "category": "Écoles",
-      "names": "HEC Paris · Wharton"
+      "names": "HEC Paris · Wharton",
+      "wide": false
     },
     {
       "category": "Scale-ups",
@@ -66,7 +72,7 @@
   ],
   "leadEyebrow": "Accompagner les dirigeants",
   "leadTitle": "Vos compétences, votre changement d'échelle",
-  "leadText": "Une entreprise change d'échelle quand son équipe dirigeante change d'échelle avec elle. Avec Mountain Path, j'emmène les comités de direction en haute montagne pour travailler la décision et le leadership dans l'incertitude. J'interviens aussi en formation avec Pollen et en conférence.",
+  "leadText": "Une entreprise change d'échelle quand son équipe dirigeante change d'échelle avec elle. Avec Mountain Path, j'emmène les comités de direction en haute montagne pour travailler la décision et le leadership dans l'incertitude. J'interviens aussi en formation avec Pollen et donne régulièrement des conférences.",
   "leadLink": "Accompagnement et conférences →",
   "ways": [
     {
